@@ -1,0 +1,15 @@
+id: harun-al-rashid
+wikidata: null
+civ: meso
+faction: caliphate
+importance: 3
+birth: { year: 766, circa: true }
+death: { year: 809 }
+reign:
+  - { start: 786, end: 809 }
+birthplace: rayy
+deathplace: tus
+places:
+  - { place: baghdad }
+  - { place: rayy }
+reviewed: false

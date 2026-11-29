@@ -1,0 +1,12 @@
+id: arpad
+wikidata: null
+civ: rome
+faction: magyars
+importance: 2
+birth: { year: 845, circa: true }
+death: { year: 907, circa: true }
+birthplace: unknown
+deathplace: unknown
+places:
+  - { place: pannonia }
+reviewed: false

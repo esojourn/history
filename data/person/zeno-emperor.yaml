@@ -1,0 +1,15 @@
+id: zeno-emperor
+wikidata: null
+civ: rome
+importance: 2
+birth: { year: 425, circa: true }
+death: { year: 491 }
+reign:
+  - { start: 474, end: 475 }
+  - { start: 476, end: 491 }
+birthplace: isauria
+deathplace: constantinople
+places:
+  - { place: constantinople }
+  - { place: isauria }
+reviewed: false

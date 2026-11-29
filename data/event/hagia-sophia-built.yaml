@@ -1,0 +1,11 @@
+id: hagia-sophia-built
+wikidata: null
+civ: rome
+type: cultural
+importance: 3
+start: { year: 532 }
+end: { year: 537 }
+places: [hagia-sophia, constantinople]
+participants:
+  - person: justinian
+reviewed: false

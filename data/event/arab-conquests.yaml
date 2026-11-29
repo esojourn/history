@@ -6,4 +6,9 @@ importance: 4
 start: { year: 632 }
 end: { year: 732 }
 places: [damascus, jerusalem, alexandria, carthage, constantinople]
+participants:
+  - person: umar
+  - person: heraclius
+  - person: tariq-ibn-ziyad
+  - person: leo-3-isaurian
 reviewed: false

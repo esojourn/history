@@ -5,4 +5,8 @@ type: political
 importance: 2
 start: { year: 843 }
 places: [verdun]
+participants:
+  - person: lothair-1
+  - person: louis-german
+  - person: charles-bald
 reviewed: false

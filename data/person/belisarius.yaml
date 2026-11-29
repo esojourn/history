@@ -1,0 +1,15 @@
+id: belisarius
+wikidata: null
+civ: rome
+importance: 3
+birth: { year: 500, circa: true }
+death: { year: 565 }
+birthplace: thrace
+deathplace: constantinople
+places:
+  - { place: dara, start: 530, end: 530 }
+  - { place: carthage, start: 533, end: 534 }
+  - { place: rome, start: 536, end: 538 }
+  - { place: ravenna, start: 540, end: 540 }
+  - { place: constantinople }
+reviewed: false

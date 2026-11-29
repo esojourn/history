@@ -1,0 +1,11 @@
+id: kleidion-battle
+wikidata: null
+civ: rome
+type: battle
+importance: 3
+start: { year: 1014 }
+places: [kleidion]
+participants:
+  - person: basil-2
+  - person: samuel-bulgaria
+reviewed: false

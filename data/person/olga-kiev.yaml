@@ -1,0 +1,15 @@
+id: olga-kiev
+wikidata: null
+civ: rome
+faction: rus
+importance: 2
+birth: { year: 890, circa: true }
+death: { year: 969 }
+reign:
+  - { start: 945, end: 962 }
+birthplace: unknown
+deathplace: kiev
+places:
+  - { place: kiev }
+  - { place: constantinople, start: 957, end: 957 }
+reviewed: false

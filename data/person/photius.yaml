@@ -1,0 +1,11 @@
+id: photius
+wikidata: null
+civ: bible
+importance: 3
+birth: { year: 810, circa: true }
+death: { year: 893, circa: true }
+birthplace: constantinople
+deathplace: unknown
+places:
+  - { place: constantinople }
+reviewed: false

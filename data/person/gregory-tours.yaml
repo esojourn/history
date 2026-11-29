@@ -1,0 +1,13 @@
+id: gregory-tours
+wikidata: null
+civ: rome
+faction: franks
+importance: 2
+birth: { year: 538, circa: true }
+death: { year: 594 }
+birthplace: clermont
+deathplace: tours
+places:
+  - { place: clermont }
+  - { place: tours, start: 573, end: 594 }
+reviewed: false

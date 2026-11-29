@@ -1,0 +1,15 @@
+id: simeon-1
+wikidata: null
+civ: rome
+faction: bulgars
+importance: 3
+birth: { year: 864, circa: true }
+death: { year: 927 }
+reign:
+  - { start: 893, end: 927 }
+birthplace: pliska
+deathplace: preslav
+places:
+  - { place: constantinople, start: 878, end: 888 }
+  - { place: preslav }
+reviewed: false

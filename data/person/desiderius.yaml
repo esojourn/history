@@ -1,0 +1,14 @@
+id: desiderius
+wikidata: null
+civ: rome
+faction: lombards
+importance: 2
+birth: { unknown: true, approx: 710 }
+death: { unknown: true, approx: 786 }
+reign:
+  - { start: 757, end: 774 }
+birthplace: unknown
+deathplace: unknown
+places:
+  - { place: pavia }
+reviewed: false

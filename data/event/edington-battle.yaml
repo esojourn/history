@@ -1,0 +1,11 @@
+id: edington-battle
+wikidata: null
+civ: rome
+type: battle
+importance: 3
+start: { year: 878 }
+places: [edington, wessex]
+participants:
+  - person: alfred-great
+  - person: guthrum
+reviewed: false

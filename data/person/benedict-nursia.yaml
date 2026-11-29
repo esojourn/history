@@ -1,0 +1,13 @@
+id: benedict-nursia
+wikidata: null
+civ: bible
+importance: 4
+birth: { year: 480, circa: true }
+death: { year: 547, circa: true }
+birthplace: nursia
+deathplace: monte-cassino
+places:
+  - { place: rome }
+  - { place: subiaco }
+  - { place: monte-cassino, start: 529, end: 547 }
+reviewed: false

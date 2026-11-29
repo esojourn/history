@@ -1,0 +1,11 @@
+id: rus-founding
+wikidata: null
+civ: rome
+type: founding
+importance: 3
+start: { year: 862, certainty: traditional }
+end: { year: 882, certainty: traditional }
+places: [novgorod, kiev]
+participants:
+  - person: rurik
+reviewed: false

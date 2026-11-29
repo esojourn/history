@@ -1,0 +1,12 @@
+id: charlemagne-conquers-lombards
+wikidata: null
+civ: rome
+type: war
+importance: 3
+start: { year: 773 }
+end: { year: 774 }
+places: [pavia, verona, rome]
+participants:
+  - person: charlemagne
+  - person: desiderius
+reviewed: false

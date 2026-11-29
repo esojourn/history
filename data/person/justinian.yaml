@@ -1,0 +1,13 @@
+id: justinian
+wikidata: null
+civ: rome
+importance: 5
+birth: { year: 482, circa: true }
+death: { year: 565 }
+reign:
+  - { start: 527, end: 565 }
+birthplace: tauresium
+deathplace: constantinople
+places:
+  - { place: constantinople }
+reviewed: false

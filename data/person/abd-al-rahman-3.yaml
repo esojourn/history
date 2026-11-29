@@ -1,0 +1,15 @@
+id: abd-al-rahman-3
+wikidata: null
+civ: rome
+faction: andalus
+importance: 3
+birth: { year: 891 }
+death: { year: 961 }
+reign:
+  - { start: 912, end: 961 }
+birthplace: corduba
+deathplace: madinat-al-zahra
+places:
+  - { place: corduba }
+  - { place: madinat-al-zahra, start: 945, end: 961 }
+reviewed: false

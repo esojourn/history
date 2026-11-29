@@ -1,0 +1,11 @@
+id: arab-conquest-persia
+wikidata: null
+civ: meso
+type: war
+importance: 3
+start: { year: 633 }
+end: { year: 651 }
+places: [qadisiyya, ctesiphon, nahavand, merv]
+participants:
+  - person: umar
+reviewed: false

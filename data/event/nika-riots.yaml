@@ -1,0 +1,13 @@
+id: nika-riots
+wikidata: null
+civ: rome
+type: uprising
+importance: 3
+start: { year: 532 }
+places: [constantinople, hippodrome-constantinople]
+participants:
+  - person: justinian
+  - person: theodora
+  - person: belisarius
+  - person: narses
+reviewed: false

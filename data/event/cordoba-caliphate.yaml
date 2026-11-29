@@ -1,0 +1,10 @@
+id: cordoba-caliphate
+wikidata: null
+civ: rome
+type: founding
+importance: 3
+start: { year: 929 }
+places: [corduba]
+participants:
+  - person: abd-al-rahman-3
+reviewed: false

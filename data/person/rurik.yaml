@@ -1,0 +1,12 @@
+id: rurik
+wikidata: null
+civ: rome
+faction: rus
+importance: 3
+birth: { unknown: true, approx: 830, certainty: traditional }
+death: { year: 879, circa: true, certainty: traditional }
+birthplace: unknown
+deathplace: novgorod
+places:
+  - { place: novgorod }
+reviewed: false

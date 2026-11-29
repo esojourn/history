@@ -1,0 +1,12 @@
+id: stephen-coronation
+wikidata: null
+civ: rome
+type: founding
+importance: 3
+start: { year: 1000 }
+places: [esztergom]
+participants:
+  - person: stephen-1-hungary
+  - person: otto-3
+  - person: sylvester-2
+reviewed: false

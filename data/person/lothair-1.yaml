@@ -1,0 +1,16 @@
+id: lothair-1
+wikidata: null
+civ: rome
+faction: franks
+importance: 2
+birth: { year: 795 }
+death: { year: 855 }
+reign:
+  - { start: 817, end: 855 }
+birthplace: unknown
+deathplace: prum
+places:
+  - { place: aachen }
+  - { place: pavia }
+  - { place: rome }
+reviewed: false

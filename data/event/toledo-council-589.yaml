@@ -1,0 +1,10 @@
+id: toledo-council-589
+wikidata: null
+civ: bible
+type: cultural
+importance: 2
+start: { year: 589 }
+places: [toledo]
+participants:
+  - person: reccared-1
+reviewed: false

@@ -1,0 +1,15 @@
+id: boris-1
+wikidata: null
+civ: rome
+faction: bulgars
+importance: 3
+birth: { unknown: true, approx: 830 }
+death: { year: 907 }
+reign:
+  - { start: 852, end: 889 }
+birthplace: unknown
+deathplace: preslav
+places:
+  - { place: pliska }
+  - { place: preslav }
+reviewed: false

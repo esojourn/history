@@ -1,0 +1,10 @@
+id: rule-of-benedict
+wikidata: null
+civ: bible
+type: cultural
+importance: 3
+start: { year: 529, circa: true }
+places: [monte-cassino]
+participants:
+  - person: benedict-nursia
+reviewed: false

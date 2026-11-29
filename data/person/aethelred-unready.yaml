@@ -1,0 +1,16 @@
+id: aethelred-unready
+wikidata: null
+civ: rome
+faction: anglo-saxons
+importance: 3
+birth: { year: 966, circa: true }
+death: { year: 1016 }
+reign:
+  - { start: 978, end: 1013 }
+  - { start: 1014, end: 1016 }
+birthplace: unknown
+deathplace: london
+places:
+  - { place: winchester }
+  - { place: london }
+reviewed: false

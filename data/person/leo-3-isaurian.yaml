@@ -1,0 +1,14 @@
+id: leo-3-isaurian
+wikidata: null
+civ: rome
+importance: 3
+birth: { year: 685, circa: true }
+death: { year: 741 }
+reign:
+  - { start: 717, end: 741 }
+birthplace: germanicea
+deathplace: constantinople
+places:
+  - { place: constantinople }
+  - { place: thrace }
+reviewed: false

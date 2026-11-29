@@ -1,0 +1,12 @@
+id: cyril-alexandria
+wikidata: null
+civ: bible
+importance: 3
+birth: { year: 376, circa: true }
+death: { year: 444 }
+birthplace: unknown
+deathplace: alexandria
+places:
+  - { place: alexandria }
+  - { place: ephesus, start: 431, end: 431 }
+reviewed: false

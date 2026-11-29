@@ -1,0 +1,16 @@
+id: otto-2
+wikidata: null
+civ: rome
+faction: germany
+importance: 3
+birth: { year: 955 }
+death: { year: 983 }
+reign:
+  - { start: 973, end: 983 }
+birthplace: unknown
+deathplace: rome
+places:
+  - { place: aachen }
+  - { place: magdeburg }
+  - { place: rome, start: 980, end: 983 }
+reviewed: false

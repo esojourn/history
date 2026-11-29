@@ -1,0 +1,13 @@
+id: brunhilda
+wikidata: null
+civ: rome
+faction: franks
+importance: 2
+birth: { year: 543, circa: true }
+death: { year: 613 }
+birthplace: toledo
+deathplace: unknown
+places:
+  - { place: metz }
+  - { place: austrasia }
+reviewed: false

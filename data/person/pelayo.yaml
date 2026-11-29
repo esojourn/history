@@ -1,0 +1,15 @@
+id: pelayo
+wikidata: null
+civ: rome
+faction: iberian-kingdoms
+importance: 2
+birth: { unknown: true, approx: 685 }
+death: { year: 737 }
+reign:
+  - { start: 718, end: 737 }
+birthplace: unknown
+deathplace: asturias
+places:
+  - { place: asturias }
+  - { place: covadonga }
+reviewed: false

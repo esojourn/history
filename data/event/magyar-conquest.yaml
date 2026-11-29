@@ -1,0 +1,12 @@
+id: magyar-conquest
+wikidata: null
+civ: rome
+type: migration
+importance: 3
+start: { year: 895 }
+end: { year: 907 }
+places: [pannonia, transylvania]
+participants:
+  - person: arpad
+  - person: simeon-1
+reviewed: false

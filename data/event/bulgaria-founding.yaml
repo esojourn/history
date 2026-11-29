@@ -1,0 +1,8 @@
+id: bulgaria-founding
+wikidata: null
+civ: rome
+type: founding
+importance: 2
+start: { year: 681 }
+places: [danube-delta, pliska]
+reviewed: false

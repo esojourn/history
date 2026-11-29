@@ -1,0 +1,15 @@
+id: nikephoros-2
+wikidata: null
+civ: rome
+importance: 2
+birth: { year: 912, circa: true }
+death: { year: 969 }
+reign:
+  - { start: 963, end: 969 }
+birthplace: cappadocia
+deathplace: constantinople
+places:
+  - { place: crete, start: 960, end: 961 }
+  - { place: constantinople }
+  - { place: cilicia }
+reviewed: false

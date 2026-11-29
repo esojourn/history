@@ -1,0 +1,8 @@
+id: whitby-synod
+wikidata: null
+civ: bible
+type: cultural
+importance: 3
+start: { year: 664 }
+places: [whitby, northumbria]
+reviewed: false

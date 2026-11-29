@@ -1,0 +1,14 @@
+id: harald-bluetooth
+wikidata: null
+civ: rome
+faction: norse
+importance: 3
+birth: { year: 910, circa: true }
+death: { year: 986, circa: true }
+reign:
+  - { start: 958, end: 986 }
+birthplace: unknown
+deathplace: unknown
+places:
+  - { place: jelling }
+reviewed: false

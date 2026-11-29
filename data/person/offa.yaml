@@ -1,0 +1,15 @@
+id: offa
+wikidata: null
+civ: rome
+faction: anglo-saxons
+importance: 2
+birth: { unknown: true, approx: 730 }
+death: { year: 796 }
+reign:
+  - { start: 757, end: 796 }
+birthplace: unknown
+deathplace: unknown
+places:
+  - { place: tamworth }
+  - { place: mercia }
+reviewed: false

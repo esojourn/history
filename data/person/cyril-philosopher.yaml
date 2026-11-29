@@ -1,0 +1,15 @@
+id: cyril-philosopher
+wikidata: null
+civ: bible
+importance: 3
+birth: { year: 827, circa: true }
+death: { year: 869 }
+birthplace: thessalonica
+deathplace: rome
+places:
+  - { place: thessalonica }
+  - { place: constantinople }
+  - { place: cherson, start: 860, end: 861 }
+  - { place: moravia, start: 863, end: 867 }
+  - { place: rome, start: 867, end: 869 }
+reviewed: false

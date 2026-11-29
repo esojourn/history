@@ -1,0 +1,15 @@
+id: abd-al-rahman-1
+wikidata: null
+civ: rome
+faction: andalus
+importance: 3
+birth: { year: 731 }
+death: { year: 788 }
+reign:
+  - { start: 756, end: 788 }
+birthplace: damascus
+deathplace: corduba
+places:
+  - { place: damascus }
+  - { place: corduba, start: 756, end: 788 }
+reviewed: false

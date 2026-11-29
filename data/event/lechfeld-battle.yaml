@@ -1,0 +1,10 @@
+id: lechfeld-battle
+wikidata: null
+civ: rome
+type: battle
+importance: 3
+start: { year: 955 }
+places: [lechfeld, augsburg]
+participants:
+  - person: otto-1
+reviewed: false

@@ -1,0 +1,14 @@
+id: stephen-1-hungary
+wikidata: null
+civ: rome
+faction: magyars
+importance: 3
+birth: { year: 975, circa: true }
+death: { year: 1038 }
+reign:
+  - { start: 997, end: 1038 }
+birthplace: esztergom
+deathplace: unknown
+places:
+  - { place: esztergom }
+reviewed: false

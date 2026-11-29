@@ -1,0 +1,12 @@
+id: isidore-seville
+wikidata: null
+civ: bible
+importance: 3
+birth: { year: 560, circa: true }
+death: { year: 636 }
+birthplace: unknown
+deathplace: hispalis
+places:
+  - { place: hispalis }
+  - { place: toledo, start: 633, end: 633 }
+reviewed: false

@@ -1,0 +1,12 @@
+id: umayyad-conquest-hispania
+wikidata: null
+civ: rome
+type: war
+importance: 4
+start: { year: 711 }
+end: { year: 718 }
+places: [gibraltar, guadalete, corduba, toledo]
+participants:
+  - person: tariq-ibn-ziyad
+  - person: roderic
+reviewed: false

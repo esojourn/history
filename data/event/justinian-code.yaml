@@ -1,0 +1,11 @@
+id: justinian-code
+wikidata: null
+civ: rome
+type: founding
+importance: 4
+start: { year: 529 }
+end: { year: 534 }
+places: [constantinople]
+participants:
+  - person: justinian
+reviewed: false

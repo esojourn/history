@@ -1,0 +1,12 @@
+id: lombard-invasion
+wikidata: null
+civ: rome
+type: migration
+importance: 3
+start: { year: 568 }
+end: { year: 572 }
+places: [pannonia, forum-iulii, milan, pavia]
+participants:
+  - person: alboin
+  - person: narses
+reviewed: false

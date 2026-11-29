@@ -1,0 +1,15 @@
+id: louis-german
+wikidata: null
+civ: rome
+faction: franks
+importance: 2
+birth: { year: 806, circa: true }
+death: { year: 876 }
+reign:
+  - { start: 843, end: 876 }
+birthplace: unknown
+deathplace: frankfurt
+places:
+  - { place: regensburg }
+  - { place: frankfurt }
+reviewed: false

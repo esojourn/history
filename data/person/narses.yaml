@@ -1,0 +1,13 @@
+id: narses
+wikidata: null
+civ: rome
+importance: 2
+birth: { year: 478, circa: true }
+death: { year: 573, circa: true }
+birthplace: armenia
+deathplace: rome
+places:
+  - { place: constantinople }
+  - { place: taginae, start: 552, end: 552 }
+  - { place: rome, start: 552, end: 573 }
+reviewed: false

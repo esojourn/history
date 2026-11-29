@@ -1,0 +1,13 @@
+id: pepin-herstal
+wikidata: null
+civ: rome
+faction: franks
+importance: 2
+birth: { year: 635, circa: true }
+death: { year: 714 }
+birthplace: unknown
+deathplace: unknown
+places:
+  - { place: austrasia }
+  - { place: metz }
+reviewed: false

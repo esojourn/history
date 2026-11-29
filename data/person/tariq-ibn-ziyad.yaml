@@ -1,0 +1,13 @@
+id: tariq-ibn-ziyad
+wikidata: null
+civ: rome
+faction: andalus
+importance: 2
+birth: { unknown: true, approx: 670 }
+death: { year: 720, circa: true }
+birthplace: unknown
+deathplace: unknown
+places:
+  - { place: gibraltar, start: 711, end: 711 }
+  - { place: toledo, start: 711, end: 714 }
+reviewed: false

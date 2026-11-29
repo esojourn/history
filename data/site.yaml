@@ -32,6 +32,7 @@ views:                       # 顶栏的快捷视图；名称在 ui.yaml 的 vie
   - { id: hellenistic, group: classical, range: [-405, -140], open: [greece, meso, egypt] }
   - { id: rome-republic, group: classical, range: [-770, -20], open: [rome] }
   - { id: roman-empire, group: classical, range: [-35, 485], open: [rome, meso] }
+  - { id: early-middle-ages, group: europe, range: [465, 1010], open: [rome, meso] }
   - { id: chunqiu, group: china, range: [-775, -470] }
   - { id: zhanguo, group: china, range: [-480, -250] }
   - { id: focus, group: china, range: [-261, -137] }

@@ -1,0 +1,12 @@
+id: justinian-plague
+wikidata: null
+civ: rome
+type: disaster
+importance: 4
+start: { year: 541 }
+end: { year: 549 }
+places: [pelusium, alexandria, constantinople]
+participants:
+  - person: justinian
+  - person: procopius
+reviewed: false

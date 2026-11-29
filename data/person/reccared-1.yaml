@@ -1,0 +1,14 @@
+id: reccared-1
+wikidata: null
+civ: rome
+faction: goths
+importance: 2
+birth: { year: 559, circa: true }
+death: { year: 601 }
+reign:
+  - { start: 586, end: 601 }
+birthplace: unknown
+deathplace: toledo
+places:
+  - { place: toledo }
+reviewed: false

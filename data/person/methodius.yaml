@@ -1,0 +1,14 @@
+id: methodius
+wikidata: null
+civ: bible
+importance: 3
+birth: { year: 815, circa: true }
+death: { year: 885 }
+birthplace: thessalonica
+deathplace: moravia
+places:
+  - { place: thessalonica }
+  - { place: bithynia }
+  - { place: moravia, start: 863, end: 885 }
+  - { place: rome, start: 867, end: 869 }
+reviewed: false

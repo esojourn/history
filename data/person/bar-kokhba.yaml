@@ -1,0 +1,12 @@
+id: bar-kokhba
+wikidata: null
+civ: bible
+importance: 2
+birth: { unknown: true, approx: 90 }
+death: { year: 135 }
+birthplace: unknown
+deathplace: betar
+places:
+  - { place: judea }
+  - { place: betar }
+reviewed: false

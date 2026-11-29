@@ -1,0 +1,13 @@
+id: bede
+wikidata: null
+civ: rome
+faction: anglo-saxons
+importance: 3
+birth: { year: 673, circa: true }
+death: { year: 735 }
+birthplace: northumbria
+deathplace: jarrow
+places:
+  - { place: jarrow }
+  - { place: northumbria }
+reviewed: false

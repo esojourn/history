@@ -1,0 +1,12 @@
+id: saxon-wars
+wikidata: null
+civ: rome
+type: war
+importance: 3
+start: { year: 772 }
+end: { year: 804 }
+places: [saxony, verden]
+participants:
+  - person: charlemagne
+  - person: alcuin
+reviewed: false

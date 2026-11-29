@@ -1,0 +1,17 @@
+id: alboin
+wikidata: null
+civ: rome
+faction: lombards
+importance: 2
+birth: { unknown: true, approx: 530 }
+death: { year: 572 }
+reign:
+  - { start: 560, end: 572 }
+birthplace: pannonia
+deathplace: verona
+places:
+  - { place: pannonia }
+  - { place: forum-iulii, start: 568, end: 568 }
+  - { place: pavia, start: 569, end: 572 }
+  - { place: verona }
+reviewed: false

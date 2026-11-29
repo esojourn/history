@@ -52,6 +52,7 @@ view.greece: 古希腊
 view.hellenistic: 亚历山大与希腊化
 view.rome-republic: 罗马王政与共和
 view.roman-empire: 罗马帝国
+view.early-middle-ages: 中世纪早期
 view.chunqiu: 春秋
 view.zhanguo: 战国
 view.focus: 秦汉之际
@@ -70,6 +71,7 @@ periods.whole: 全程
 viewgroup.china: 中国
 viewgroup.bible: 圣经与教会历史
 viewgroup.classical: 希腊与罗马
+viewgroup.europe: 中世纪与近代欧洲
 open.default: 只展开中国
 open.all: 全部展开
 open.none: 全部收起

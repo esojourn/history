@@ -1,0 +1,15 @@
+id: henry-fowler
+wikidata: null
+civ: rome
+faction: germany
+importance: 3
+birth: { year: 876, circa: true }
+death: { year: 936 }
+reign:
+  - { start: 919, end: 936 }
+birthplace: memleben
+deathplace: memleben
+places:
+  - { place: quedlinburg }
+  - { place: saxony }
+reviewed: false

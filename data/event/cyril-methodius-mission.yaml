@@ -1,0 +1,14 @@
+id: cyril-methodius-mission
+wikidata: null
+civ: bible
+type: cultural
+importance: 3
+start: { year: 863 }
+end: { year: 885 }
+places: [moravia, pannonia, rome]
+participants:
+  - person: cyril-philosopher
+  - person: methodius
+  - person: photius
+  - person: louis-german
+reviewed: false

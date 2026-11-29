@@ -1,0 +1,9 @@
+id: anglo-saxon-settlement
+wikidata: null
+civ: rome
+type: migration
+importance: 3
+start: { year: 449, circa: true }
+end: { year: 600, circa: true }
+places: [britain, kent, northumbria]
+reviewed: false

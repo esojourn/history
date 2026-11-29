@@ -1,6 +1,7 @@
 id: pepin-short
 wikidata: null
 civ: rome
+faction: franks
 importance: 3
 birth: { year: 714, circa: true }
 death: { year: 768 }

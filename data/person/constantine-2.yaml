@@ -1,0 +1,14 @@
+id: constantine-2
+wikidata: null
+civ: rome
+importance: 1
+birth: { year: 316 }
+death: { year: 340 }
+reign:
+  - { start: 337, end: 340 }
+birthplace: arelate
+deathplace: aquileia
+places:
+  - { place: trier }
+  - { place: aquileia }
+reviewed: false

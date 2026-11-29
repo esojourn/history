@@ -1,0 +1,13 @@
+id: vandalic-war
+wikidata: null
+civ: rome
+type: war
+importance: 2
+start: { year: 533 }
+end: { year: 534 }
+places: [carthage]
+participants:
+  - person: belisarius
+  - person: justinian
+  - person: procopius
+reviewed: false

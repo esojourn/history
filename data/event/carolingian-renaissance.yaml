@@ -1,0 +1,14 @@
+id: carolingian-renaissance
+wikidata: null
+civ: rome
+type: cultural
+importance: 3
+start: { year: 780, circa: true }
+end: { year: 880, circa: true }
+places: [aachen, tours]
+participants:
+  - person: charlemagne
+  - person: alcuin
+  - person: louis-pious
+  - person: charles-bald
+reviewed: false

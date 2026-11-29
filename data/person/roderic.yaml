@@ -1,0 +1,15 @@
+id: roderic
+wikidata: null
+civ: rome
+faction: goths
+importance: 1
+birth: { unknown: true, approx: 670 }
+death: { year: 711 }
+reign:
+  - { start: 710, end: 711 }
+birthplace: unknown
+deathplace: guadalete
+places:
+  - { place: toledo }
+  - { place: corduba }
+reviewed: false

@@ -1,0 +1,13 @@
+id: eusebius-caesarea
+wikidata: null
+civ: bible
+importance: 3
+birth: { year: 260, circa: true }
+death: { year: 339 }
+birthplace: unknown
+deathplace: caesarea
+places:
+  - { place: caesarea }
+  - { place: nicaea, start: 325, end: 325 }
+  - { place: constantinople }
+reviewed: false

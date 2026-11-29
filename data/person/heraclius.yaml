@@ -1,0 +1,16 @@
+id: heraclius
+wikidata: null
+civ: rome
+importance: 4
+birth: { year: 575, circa: true }
+death: { year: 641 }
+reign:
+  - { start: 610, end: 641 }
+birthplace: cappadocia
+deathplace: constantinople
+places:
+  - { place: carthage, start: 600, end: 610 }
+  - { place: constantinople }
+  - { place: nineveh, start: 627, end: 627 }
+  - { place: jerusalem, start: 630, end: 630 }
+reviewed: false

@@ -1,0 +1,14 @@
+id: gothic-war
+wikidata: null
+civ: rome
+type: war
+importance: 3
+start: { year: 535 }
+end: { year: 554 }
+places: [sicily, naples, rome, ravenna, milan, taginae]
+participants:
+  - person: justinian
+  - person: belisarius
+  - person: narses
+  - person: totila
+reviewed: false

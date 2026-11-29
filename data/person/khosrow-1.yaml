@@ -1,0 +1,15 @@
+id: khosrow-1
+wikidata: null
+civ: meso
+faction: sasanian
+importance: 3
+birth: { unknown: true, approx: 512 }
+death: { year: 579 }
+reign:
+  - { start: 531, end: 579 }
+birthplace: unknown
+deathplace: ctesiphon
+places:
+  - { place: ctesiphon }
+  - { place: antioch, start: 540, end: 540 }
+reviewed: false

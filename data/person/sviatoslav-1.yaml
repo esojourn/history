@@ -1,0 +1,15 @@
+id: sviatoslav-1
+wikidata: null
+civ: rome
+faction: rus
+importance: 3
+birth: { year: 942, circa: true }
+death: { year: 972 }
+reign:
+  - { start: 962, end: 972 }
+birthplace: kiev
+deathplace: unknown
+places:
+  - { place: kiev }
+  - { place: durostorum, start: 971, end: 971 }
+reviewed: false

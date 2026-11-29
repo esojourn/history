@@ -1,0 +1,16 @@
+id: totila
+wikidata: null
+civ: rome
+faction: goths
+importance: 2
+birth: { unknown: true, approx: 516 }
+death: { year: 552 }
+reign:
+  - { start: 541, end: 552 }
+birthplace: unknown
+deathplace: taginae
+places:
+  - { place: pavia }
+  - { place: naples, start: 543, end: 543 }
+  - { place: rome, start: 546, end: 552 }
+reviewed: false

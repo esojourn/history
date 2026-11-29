@@ -1,0 +1,13 @@
+id: boethius
+wikidata: null
+civ: rome
+importance: 3
+birth: { year: 480, circa: true }
+death: { year: 524 }
+birthplace: rome
+deathplace: pavia
+places:
+  - { place: rome }
+  - { place: ravenna }
+  - { place: pavia, start: 523, end: 524 }
+reviewed: false

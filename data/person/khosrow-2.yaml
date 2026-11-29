@@ -1,0 +1,14 @@
+id: khosrow-2
+wikidata: null
+civ: meso
+faction: sasanian
+importance: 2
+birth: { year: 570, circa: true }
+death: { year: 628 }
+reign:
+  - { start: 590, end: 628 }
+birthplace: unknown
+deathplace: ctesiphon
+places:
+  - { place: ctesiphon }
+reviewed: false

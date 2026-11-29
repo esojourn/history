@@ -1,6 +1,7 @@
 id: charles-martel
 wikidata: null
 civ: rome
+faction: franks
 importance: 3
 birth: { year: 688, circa: true }
 death: { year: 741 }

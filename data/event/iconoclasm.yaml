@@ -1,0 +1,13 @@
+id: iconoclasm
+wikidata: null
+civ: bible
+type: cultural
+importance: 3
+start: { year: 726 }
+end: { year: 843 }
+places: [constantinople, nicaea]
+participants:
+  - person: leo-3-isaurian
+  - person: irene-athens
+  - person: john-damascus
+reviewed: false

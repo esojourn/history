@@ -1,0 +1,15 @@
+id: louis-pious
+wikidata: null
+civ: rome
+faction: franks
+importance: 3
+birth: { year: 778 }
+death: { year: 840 }
+reign:
+  - { start: 814, end: 840 }
+birthplace: aquitaine
+deathplace: ingelheim
+places:
+  - { place: aquitaine, start: 781, end: 814 }
+  - { place: aachen, start: 814, end: 840 }
+reviewed: false

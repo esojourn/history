@@ -8,4 +8,5 @@ end: { year: 135 }
 places: [judea, jerusalem]
 participants:
   - person: hadrian
+  - person: bar-kokhba
 reviewed: false

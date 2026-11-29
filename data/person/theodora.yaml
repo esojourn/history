@@ -1,0 +1,12 @@
+id: theodora
+wikidata: null
+civ: rome
+importance: 3
+birth: { year: 500, circa: true }
+death: { year: 548 }
+birthplace: unknown
+deathplace: constantinople
+places:
+  - { place: constantinople }
+  - { place: alexandria }
+reviewed: false

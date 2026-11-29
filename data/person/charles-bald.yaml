@@ -1,0 +1,16 @@
+id: charles-bald
+wikidata: null
+civ: rome
+faction: franks
+importance: 3
+birth: { year: 823 }
+death: { year: 877 }
+reign:
+  - { start: 843, end: 877 }
+birthplace: frankfurt
+deathplace: alps
+places:
+  - { place: paris }
+  - { place: orleans }
+  - { place: rome, start: 875, end: 875 }
+reviewed: false

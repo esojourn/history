@@ -1,0 +1,13 @@
+id: byzantine-sasanian-war-602
+wikidata: null
+civ: meso
+type: war
+importance: 3
+start: { year: 602 }
+end: { year: 628 }
+places: [dara, jerusalem, alexandria, constantinople, nineveh, ctesiphon]
+participants:
+  - person: khosrow-2
+  - person: heraclius
+  - person: maurice
+reviewed: false

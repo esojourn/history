@@ -1,0 +1,14 @@
+id: lucius-verus
+wikidata: null
+civ: rome
+importance: 2
+birth: { year: 130 }
+death: { year: 169 }
+reign:
+  - { start: 161, end: 169 }
+birthplace: rome
+deathplace: altinum
+places:
+  - { place: rome }
+  - { place: antioch, start: 162, end: 166 }
+reviewed: false

@@ -1,0 +1,10 @@
+id: lindisfarne-raid
+wikidata: null
+civ: rome
+type: battle
+importance: 3
+start: { year: 793 }
+places: [lindisfarne, northumbria]
+participants:
+  - person: alcuin
+reviewed: false

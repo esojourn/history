@@ -1,6 +1,7 @@
 id: charlemagne
 wikidata: null
 civ: rome
+faction: franks
 importance: 5
 birth: { year: 748, circa: true }
 death: { year: 814 }

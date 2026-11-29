@@ -1,0 +1,15 @@
+id: guthrum
+wikidata: null
+civ: rome
+faction: norse
+importance: 1
+birth: { unknown: true, approx: 835 }
+death: { year: 890 }
+reign:
+  - { start: 880, end: 890 }
+birthplace: unknown
+deathplace: east-anglia
+places:
+  - { place: edington, start: 878, end: 878 }
+  - { place: east-anglia, start: 880, end: 890 }
+reviewed: false

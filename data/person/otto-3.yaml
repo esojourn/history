@@ -1,0 +1,16 @@
+id: otto-3
+wikidata: null
+civ: rome
+faction: germany
+importance: 3
+birth: { year: 980 }
+death: { year: 1002 }
+reign:
+  - { start: 983, end: 1002 }
+birthplace: unknown
+deathplace: civita-castellana
+places:
+  - { place: aachen }
+  - { place: rome, start: 996, end: 1001 }
+  - { place: gniezno, start: 1000, end: 1000 }
+reviewed: false

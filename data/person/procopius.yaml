@@ -1,0 +1,13 @@
+id: procopius
+wikidata: null
+civ: rome
+importance: 2
+birth: { year: 500, circa: true }
+death: { unknown: true, approx: 565 }
+birthplace: caesarea
+deathplace: unknown
+places:
+  - { place: constantinople }
+  - { place: carthage, start: 533, end: 536 }
+  - { place: rome, start: 536, end: 540 }
+reviewed: false

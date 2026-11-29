@@ -1,0 +1,16 @@
+id: umar
+wikidata: null
+civ: meso
+faction: caliphate
+importance: 3
+birth: { year: 584, circa: true }
+death: { year: 644 }
+reign:
+  - { start: 634, end: 644 }
+birthplace: mecca
+deathplace: medina
+places:
+  - { place: mecca }
+  - { place: medina, start: 622, end: 644 }
+  - { place: jerusalem, start: 638, end: 638 }
+reviewed: false

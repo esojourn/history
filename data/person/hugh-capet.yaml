@@ -1,0 +1,16 @@
+id: hugh-capet
+wikidata: null
+civ: rome
+faction: franks
+importance: 3
+birth: { year: 940, circa: true }
+death: { year: 996 }
+reign:
+  - { start: 987, end: 996 }
+birthplace: unknown
+deathplace: unknown
+places:
+  - { place: paris }
+  - { place: orleans }
+  - { place: noyon, start: 987, end: 987 }
+reviewed: false

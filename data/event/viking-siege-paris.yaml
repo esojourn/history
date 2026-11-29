@@ -1,0 +1,9 @@
+id: viking-siege-paris
+wikidata: null
+civ: rome
+type: battle
+importance: 3
+start: { year: 885 }
+end: { year: 886 }
+places: [paris]
+reviewed: false

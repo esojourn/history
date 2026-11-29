@@ -1,0 +1,10 @@
+id: normandy-founding
+wikidata: null
+civ: rome
+type: founding
+importance: 3
+start: { year: 911 }
+places: [rouen]
+participants:
+  - person: rollo
+reviewed: false

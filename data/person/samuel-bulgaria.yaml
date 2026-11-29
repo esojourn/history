@@ -1,0 +1,16 @@
+id: samuel-bulgaria
+wikidata: null
+civ: rome
+faction: bulgars
+importance: 2
+birth: { unknown: true, approx: 945 }
+death: { year: 1014 }
+reign:
+  - { start: 997, end: 1014 }
+birthplace: unknown
+deathplace: prespa
+places:
+  - { place: ohrid }
+  - { place: prespa }
+  - { place: kleidion, start: 1014, end: 1014 }
+reviewed: false

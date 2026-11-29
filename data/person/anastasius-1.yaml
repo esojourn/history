@@ -1,0 +1,13 @@
+id: anastasius-1
+wikidata: null
+civ: rome
+importance: 2
+birth: { year: 431, circa: true }
+death: { year: 518 }
+reign:
+  - { start: 491, end: 518 }
+birthplace: dyrrhachium
+deathplace: constantinople
+places:
+  - { place: constantinople }
+reviewed: false

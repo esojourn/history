@@ -7,4 +7,5 @@ start: { year: 431 }
 places: [ephesus]
 participants:
   - person: theodosius-2
+  - person: cyril-alexandria
 reviewed: false

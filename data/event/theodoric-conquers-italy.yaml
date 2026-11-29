@@ -1,0 +1,13 @@
+id: theodoric-conquers-italy
+wikidata: null
+civ: rome
+type: war
+importance: 3
+start: { year: 489 }
+end: { year: 493 }
+places: [verona, ravenna, pavia]
+participants:
+  - person: theodoric-great
+  - person: odoacer
+  - person: zeno-emperor
+reviewed: false

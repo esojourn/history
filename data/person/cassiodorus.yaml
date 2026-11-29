@@ -1,0 +1,13 @@
+id: cassiodorus
+wikidata: null
+civ: rome
+importance: 2
+birth: { year: 485, circa: true }
+death: { year: 585, circa: true }
+birthplace: scyllacium
+deathplace: scyllacium
+places:
+  - { place: ravenna }
+  - { place: constantinople, start: 540, end: 554 }
+  - { place: scyllacium }
+reviewed: false

@@ -1,0 +1,13 @@
+id: maurice
+wikidata: null
+civ: rome
+importance: 2
+birth: { year: 539 }
+death: { year: 602 }
+reign:
+  - { start: 582, end: 602 }
+birthplace: cappadocia
+deathplace: chalcedon
+places:
+  - { place: constantinople }
+reviewed: false

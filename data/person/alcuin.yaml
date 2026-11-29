@@ -1,0 +1,14 @@
+id: alcuin
+wikidata: null
+civ: rome
+faction: franks
+importance: 3
+birth: { year: 735, circa: true }
+death: { year: 804 }
+birthplace: northumbria
+deathplace: tours
+places:
+  - { place: eboracum, start: 740, end: 782 }
+  - { place: aachen, start: 782, end: 796 }
+  - { place: tours, start: 796, end: 804 }
+reviewed: false

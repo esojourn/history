@@ -1,0 +1,15 @@
+id: aethelberht-kent
+wikidata: null
+civ: rome
+faction: anglo-saxons
+importance: 2
+birth: { year: 550, circa: true }
+death: { year: 616 }
+reign:
+  - { start: 589, end: 616 }
+birthplace: unknown
+deathplace: canterbury
+places:
+  - { place: canterbury }
+  - { place: kent }
+reviewed: false

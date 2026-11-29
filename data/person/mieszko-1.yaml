@@ -1,0 +1,15 @@
+id: mieszko-1
+wikidata: null
+civ: rome
+faction: west-slavs
+importance: 3
+birth: { year: 930, circa: true }
+death: { year: 992 }
+reign:
+  - { start: 960, end: 992 }
+birthplace: unknown
+deathplace: poznan
+places:
+  - { place: gniezno }
+  - { place: poznan }
+reviewed: false

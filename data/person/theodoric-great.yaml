@@ -1,0 +1,17 @@
+id: theodoric-great
+wikidata: null
+civ: rome
+faction: goths
+importance: 4
+birth: { year: 454, circa: true }
+death: { year: 526 }
+reign:
+  - { start: 474, end: 526 }
+birthplace: pannonia
+deathplace: ravenna
+places:
+  - { place: constantinople, start: 461, end: 471 }
+  - { place: ravenna }
+  - { place: verona }
+  - { place: pavia }
+reviewed: false

@@ -1,0 +1,11 @@
+id: hugh-capet-election
+wikidata: null
+civ: rome
+type: political
+importance: 3
+start: { year: 987 }
+places: [noyon, reims, paris]
+participants:
+  - person: hugh-capet
+  - person: sylvester-2
+reviewed: false

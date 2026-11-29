@@ -1,0 +1,16 @@
+id: krum
+wikidata: null
+civ: rome
+faction: bulgars
+importance: 2
+birth: { unknown: true, approx: 760 }
+death: { year: 814 }
+reign:
+  - { start: 803, end: 814 }
+birthplace: unknown
+deathplace: unknown
+places:
+  - { place: pliska }
+  - { place: serdica, start: 809, end: 809 }
+  - { place: adrianople, start: 813, end: 813 }
+reviewed: false

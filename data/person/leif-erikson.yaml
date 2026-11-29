@@ -1,0 +1,13 @@
+id: leif-erikson
+wikidata: null
+civ: rome
+faction: norse
+importance: 3
+birth: { year: 970, circa: true }
+death: { year: 1020, circa: true }
+birthplace: iceland
+deathplace: greenland
+places:
+  - { place: greenland }
+  - { place: vinland }
+reviewed: false
