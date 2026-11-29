@@ -104,17 +104,38 @@ body.river { display: flex; flex-direction: column; overflow: hidden; }
 .menu-foot a:hover { text-decoration: underline; }
 
 /* 说明、更新历史弹窗（内容取自 README.md、CHANGELOG.md） */
-dialog.about { width: min(860px, 94vw); max-height: 88vh; padding: 0; border: 1px solid #ccc; border-radius: 8px; overflow: auto; }
-dialog.about::backdrop { background: rgba(0,0,0,.4); }
-.about-close { position: sticky; top: 0; text-align: right; background: #fff; padding: .3rem .6rem 0; }
-.about-close button { font-size: 1.5rem; line-height: 1; border: 0; background: none; cursor: pointer; }
-.about-body { padding: 0 1.4rem 1.4rem; line-height: 1.75; font-size: calc(.95rem * var(--fz)); }
-.about-body img { max-width: 100%; height: auto; border: 1px solid #ddd; }
+dialog.about { width: min(760px, 94vw); max-height: 88vh; padding: 0; border: 1px solid var(--line); border-radius: 10px; overflow: auto; background: var(--card); color: var(--ink); box-shadow: 0 18px 48px rgba(27, 42, 49, .22); }
+dialog.about::backdrop { background: rgba(27, 42, 49, .45); }
+.about-close { position: sticky; top: 0; z-index: 1; text-align: right; background: var(--card); padding: .4rem .6rem 0; }
+.about-close button { font-size: 1.4rem; line-height: 1; border: 0; background: none; cursor: pointer; color: var(--ink-3); padding: 2px 6px; }
+.about-close button:hover { color: var(--ink); }
+/* 正文排版：标题只比正文略大，靠字体、粗细和分隔线区分层次，不靠字号 */
+.about-body { padding: 0 1.8rem 1.6rem; line-height: 1.8; font-size: calc(14.5px * var(--fz)); color: var(--ink); }
+.about-body h1 { font: calc(22px * var(--fz))/1.3 var(--kai); letter-spacing: .06em; margin: 0 0 .9rem; padding-bottom: .55rem; border-bottom: 1px solid var(--line); }
+.about-body h2 { font-size: calc(16px * var(--fz)); font-weight: 600; line-height: 1.4; margin: 1.8rem 0 .5rem; padding-left: .6rem; border-left: 3px solid var(--zhu); }
+.about-body h1 + h2 { margin-top: 1rem; }
+.about-body h3 { font-size: calc(14.5px * var(--fz)); font-weight: 600; line-height: 1.4; margin: 1.3rem 0 .35rem; color: var(--ink); }
+.about-body h4 { font-size: calc(14px * var(--fz)); font-weight: 600; margin: 1rem 0 .3rem; color: var(--ink-2); }
+.about-body p { margin: .45rem 0; }
+.about-body ul, .about-body ol { margin: .4rem 0; padding-left: 1.4rem; }
+.about-body li { margin: .15rem 0; }
+.about-body li::marker { color: var(--ink-3); }
+.about-body a { color: var(--qing); }
+.about-body code { font-size: .9em; background: var(--paper); padding: .05em .35em; border-radius: 3px; }
+.about-body hr { border: 0; border-top: 1px solid var(--line); margin: 1.4rem 0; }
+.about-body img { max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 4px; margin: .4rem 0; }
 .about-body img[src*="mobile"] { width: 340px; }
-.about-body table { border-collapse: collapse; font-size: calc(.85rem * var(--fz)); display: block; overflow-x: auto; }
-.about-body th, .about-body td { border: 1px solid #ddd; padding: .3rem .5rem; vertical-align: top; }
-.about-body pre { background: #f5f5f5; padding: .6rem; overflow-x: auto; }
-.about-gh { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #ddd; font-weight: bold; }
+.about-body table { border-collapse: collapse; font-size: calc(13px * var(--fz)); display: block; overflow-x: auto; margin: .6rem 0; }
+.about-body th, .about-body td { border: 1px solid var(--line); padding: .3rem .55rem; vertical-align: top; }
+.about-body th { background: var(--paper); font-weight: 600; }
+.about-body pre { background: var(--paper); padding: .6rem .8rem; border-radius: 4px; overflow-x: auto; font-size: calc(13px * var(--fz)); }
+.about-body pre code { background: none; padding: 0; }
+@media (max-width: 720px) {
+  .about-body { padding: 0 1.1rem 1.3rem; font-size: calc(14px * var(--fz)); }
+  .about-body h1 { font-size: calc(20px * var(--fz)); }
+  .about-body h2 { font-size: calc(15px * var(--fz)); margin-top: 1.5rem; }
+}
+.about-gh { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); font-weight: 600; }
 .mmore button.mnext { border-color: var(--ink-2); font-weight: 600; }
 .seg.fz button { padding: 5px 9px; }
 .seg.fz button:disabled { opacity: .35; cursor: default; }
