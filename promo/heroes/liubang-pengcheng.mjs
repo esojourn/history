@@ -1,4 +1,4 @@
-// 《峡谷之外》刘邦彭城一篇《刘邦：三次推下车，三次抱回来》（竖屏 1080×1920）：
+// 《峡谷之外》刘邦彭城一篇《保护队友的刘邦，把自己孩子推下车》（竖屏 1080×1920；项目方 2026-11-30 改标题，原题“刘邦：三次推下车，三次抱回来”）：
 //   第一屏标题画面 → 开头游戏图片 → 网站手机画幅录屏（人物卡、事件卡、关系图）+ 史书原文的文字卡 → 结尾卡。不配地图。
 // 用法：node promo/heroes/liubang-pengcheng.mjs [--still] [--music <音乐文件>]
 //   先做两件事：仓库根目录 npm run build；按 liubang-pengcheng.yaml 开头的命令配音。
@@ -38,7 +38,7 @@ const SHOTS = loadNarration(path.join(HERE, 'liubang-pengcheng.yaml'), '## 八�
 const SEC = (() => { const md = fs.readFileSync(path.join(HERE, 'scripts.md'), 'utf8').replace(/\r\n/g, '\n'), i = md.indexOf('## 八、'), j = md.indexOf('\n---', i); return md.slice(i, j < 0 ? undefined : j); })();
 const notRead = SEC.slice(0, SEC.indexOf(END)).split('\n').filter(l => l.startsWith('|') && l.includes('不念')).map(l => l.split('|')[2].trim());
 const [TITLE_ROW, SOURCES] = notRead;
-if (TITLE_ROW !== '峡谷之外的真实历史 / 三次推下车 / 三次抱回来 / 刘邦') { console.error('scripts.md 第八篇的第一屏文字变了，先改本脚本的第一屏'); process.exit(1); }
+if (TITLE_ROW !== '峡谷之外的真实历史 / 保护队友的刘邦 / 把自己孩子推下车 / 刘邦') { console.error('scripts.md 第八篇的第一屏文字变了，先改本脚本的第一屏'); process.exit(1); }
 if (!SOURCES || !SOURCES.startsWith('史实核对自：')) { console.error('scripts.md 第八篇找不到结尾卡上的小字'); process.exit(1); }
 const SHOT = Object.fromEntries(SHOTS.map(s => [s.id, s]));
 const VO = Object.fromEntries(JSON.parse(fs.readFileSync(path.join(VOICE, 'timing.json'), 'utf8')).shots.map(s => [s.id, s]));
@@ -240,7 +240,7 @@ const SERIES = `<div style="position:absolute;left:0;right:0;top:104px;display:f
   + `<span style="margin-left:8px;padding:6px 10px 8px 22px;background:#b3392b;border-radius:4px;font-size:72px;font-weight:900;letter-spacing:12px;color:#fff;box-shadow:0 6px 20px rgba(0,0,0,.35)">真实历史</span></div>`;
 const pages = {
   // 第一屏（成片第一帧，也是平台上的预览图）：版式同韩信“胯下之辱”一篇。竖版图居中，同一造型的横版图模糊垫底；
-  // 大标题分两行“三次推下车 / 三次抱回来”，后一行金色
+  // 大标题分两行“保护队友的刘邦 / 把自己孩子推下车”，后一行金色。一行 8 个字，132 像素放不下 1080 宽，字号改 112、字距 6
   cover: `<body style="background:#0d1216;color:#fff;font-family:'Microsoft YaHei'">
     <img src="${dataUrl(IMG)}" style="position:absolute;left:-1000px;top:0;height:1920px;filter:blur(30px) brightness(.55) saturate(.8)">
     <img src="${dataUrl(IMG_V)}" style="position:absolute;left:0;top:300px;width:1080px;
@@ -248,7 +248,7 @@ const pages = {
     <div style="position:absolute;left:0;right:0;top:0;height:520px;background:linear-gradient(rgba(13,18,22,.92) 0,rgba(13,18,22,.75) 200px,transparent)"></div>
     <div style="position:absolute;left:0;right:0;top:1100px;bottom:0;background:linear-gradient(transparent,rgba(13,18,22,.9) 300px,#0d1216 520px)"></div>
     ${SERIES}
-    <div style="position:absolute;left:0;right:0;top:1340px;text-align:center;font:700 132px/1.22 ${KAI};letter-spacing:10px;text-indent:10px;text-shadow:0 6px 30px rgba(0,0,0,.7)">三次推下车<br><span style="color:#f2c96b">三次抱回来</span></div>
+    <div style="position:absolute;left:0;right:0;top:1340px;text-align:center;font:700 112px/1.26 ${KAI};letter-spacing:6px;text-indent:6px;text-shadow:0 6px 30px rgba(0,0,0,.7)">保护队友的刘邦<br><span style="color:#f2c96b">把自己孩子推下车</span></div>
     <div style="position:absolute;left:0;right:0;top:1720px;text-align:center;font-size:36px;letter-spacing:10px;text-indent:10px;color:rgba(241,236,224,.75)">刘邦</div>
     <div style="position:absolute;right:30px;bottom:30px;font-size:24px;color:rgba(241,236,224,.7)">${CREDIT}</div>
   </body>`,
@@ -261,7 +261,7 @@ const pages = {
     <div style="position:absolute;left:0;right:0;top:330px;height:90px;background:linear-gradient(#0d1216,transparent)"></div>
     <div style="position:absolute;left:0;right:0;top:1370px;height:160px;background:linear-gradient(transparent,#0d1216)"></div>
     ${SERIES}
-    <div style="position:absolute;left:0;right:0;top:256px;text-align:center;font:700 46px ${KAI};letter-spacing:6px;text-indent:6px;color:#f1ece0;text-shadow:0 3px 14px rgba(0,0,0,.6)">刘邦：三次推下车，三次抱回来</div>
+    <div style="position:absolute;left:0;right:0;top:256px;text-align:center;font:700 46px ${KAI};letter-spacing:6px;text-indent:6px;color:#f1ece0;text-shadow:0 3px 14px rgba(0,0,0,.6)">保护队友的刘邦，把自己孩子推下车</div>
     <div style="position:absolute;left:36px;top:1466px;padding:8px 18px;border-radius:8px;background:rgba(0,0,0,.55);font-size:28px;letter-spacing:1px;color:#f1ece0">${CREDIT}</div>
   </body>`,
   // 结尾卡：二维码、网址；最下面小字是核实过的史料（只显示、不念）
