@@ -14,7 +14,8 @@
 // 内容全部取自 scripts.md 对应的那一篇（以 scripts.md 为准，txt 只是导出，不要手改）。
 // 用法：node promo/heroes/export-txt.mjs            给已出成片的每一期导出
 //       node promo/heroes/export-txt.mjs lanling2   只导出某一期（没出成片也照样导出）
-// 出文件：promo/out/heroes/<编号>-<期>/<期>.txt，如 002-lanling/lanling.txt（UTF-8 带 BOM，Windows 换行，记事本直接能看）
+// 出文件：promo/out/heroes/<编号>-<期>/<期>.txt，如 002-lanling/lanling.txt（UTF-8 带 BOM，Windows 换行，记事本直接能看）；
+//         同时出一份不带任何网址的 <期>-nourl.txt（没有网站网址那一行，书目只留书名篇名），配打码版成片用
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -102,6 +103,33 @@ function exportOne(id) {
   const file = path.join(dir, `${id}.txt`);
   fs.writeFileSync(file, '﻿' + L.join('\r\n') + '\r\n', 'utf8');
   console.log(`导出 ${path.relative(ROOT, file)}（旁白 ${spoken.length} 段，书目 ${books.length} 种）`);
+
+  // 不带网址的另一稿（项目方 2026-12-01 要求，配打码版成片用）：去掉网站网址那一行，
+  // 其余各行里的网址也去掉——书目只留书名篇名；番外篇“全曲：网址”整句去掉。
+  const N = [L[0], '', ...L.slice(4).map(stripUrls)];
+  const left = N.filter((l) => /https?:\/\/|www\.|\b[\w-]+\.(?:cn|com|org|net|jp)\b/i.test(l));
+  if (left.length) throw new Error(`第${no}篇去网址后还有网址：\n${left.join('\n')}`);
+  const fileN = path.join(dir, `${id}-nourl.txt`);
+  fs.writeFileSync(fileN, '﻿' + N.join('\r\n') + '\r\n', 'utf8');
+  console.log(`导出 ${path.relative(ROOT, fileN)}（不带网址）`);
+}
+
+function stripUrls(line) {
+  // 网址里可能有汉字和英文括号（维基文库的路径，如“史記_(維基文庫點校本)/卷092”），
+  // 所以网址到空白或中文标点（全角括号、冒号、逗号等）为止；后面紧跟的说明照留，
+  // 如“卷八 网址（维基文库标注……）”→“卷八（维基文库标注……）”
+  const URL = 'https?:\\/\\/[^\\s（），：；。、“”]+';
+  let s = line
+    .replace(new RegExp(`（\\s*${URL}\\s*）`, 'g'), '')                          // “文字（网址）”
+    .replace(new RegExp(`\\s*${URL}(?:\\s(?=[\\u4e00-\\u9fff]))?`, 'g'), '')     // 裸网址，连同后面隔开汉字的空格
+    .replace(/）与（/g, '；')   // “列表 网址1（说明1）与 网址2（说明2）”去掉网址后并成一个括号
+    .trimEnd();
+  // 网址去掉后句子停在冒号上（“全曲：”），把这一小句整个去掉，补上句号（本来就以冒号结尾的“查过的原文：”不动）
+  if (s !== line.trimEnd() && /[：:]$/.test(s)) {
+    const k = Math.max(s.lastIndexOf('，'), s.lastIndexOf('；'), s.lastIndexOf('。'));
+    s = (k < 0 ? '' : s.slice(0, k)) + '。';
+  }
+  return s;
 }
 
 const want = process.argv.slice(2);
