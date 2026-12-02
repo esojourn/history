@@ -36,6 +36,7 @@ const EPISODES = {
   'hanxin-kuaxia': { no: '六', dir: '006-hanxin-kuaxia', person: 'han-xin' },
   'hanxin-duoduo': { no: '七', dir: '007-hanxin-duoduo', person: 'han-xin' },
   'liubang-pengcheng': { no: '八', dir: '008-liubang-pengcheng', person: 'liu-bang' },
+  'liubang-baideng': { no: '九', dir: '009-liubang-baideng', person: 'liu-bang' },
 };
 
 const md = fs.readFileSync(path.join(HERE, 'scripts.md'), 'utf8').replace(/\r\n/g, '\n');
@@ -124,6 +125,8 @@ function stripUrls(line) {
     .replace(new RegExp(`\\s*${URL}(?:\\s(?=[\\u4e00-\\u9fff]))?`, 'g'), '')     // 裸网址，连同后面隔开汉字的空格
     .replace(/）与（/g, '；')   // “列表 网址1（说明1）与 网址2（说明2）”去掉网址后并成一个括号
     .trimEnd();
+  // 两个网址用顿号隔开（“网址1、网址2”，第九篇三家注那一行）：网址去掉后行尾剩一个顿号，去掉
+  if (s !== line.trimEnd()) s = s.replace(/、$/, '');
   // 网址去掉后句子停在冒号上（“全曲：”），把这一小句整个去掉，补上句号（本来就以冒号结尾的“查过的原文：”不动）
   if (s !== line.trimEnd() && /[：:]$/.test(s)) {
     const k = Math.max(s.lastIndexOf('，'), s.lastIndexOf('；'), s.lastIndexOf('。'));
