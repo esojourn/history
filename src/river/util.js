@@ -23,7 +23,7 @@ export function fontButtons() {
   sync();
   addEventListener('fzchange', fitBars); addEventListener('resize', fitBars);
 }
-// 顶栏一行放不下（会换行）时，隐藏标题“世界历史”。最右边的菜单按钮一直留着（说明、更新历史都在里面）
+// 顶栏一行放不下（会换行）时，隐藏标题“历史长河”。最右边的菜单按钮一直留着（说明、更新历史都在里面）
 export function fitBars() {
   const wraps = bar => { const tops = [...bar.children].filter(c => c.offsetParent).map(c => c.getBoundingClientRect().top); return Math.max(...tops) - Math.min(...tops) > 12; };
   document.querySelectorAll('.bar').forEach(bar => {
