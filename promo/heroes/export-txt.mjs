@@ -37,6 +37,7 @@ const EPISODES = {
   'hanxin-duoduo': { no: '七', dir: '007-hanxin-duoduo', person: 'han-xin' },
   'liubang-pengcheng': { no: '八', dir: '008-liubang-pengcheng', person: 'liu-bang' },
   'liubang-baideng': { no: '九', dir: '009-liubang-baideng', person: 'liu-bang' },
+  'liubang-beigeng': { no: '十', dir: '010-liubang-beigeng', person: 'liu-bang' },
 };
 
 const md = fs.readFileSync(path.join(HERE, 'scripts.md'), 'utf8').replace(/\r\n/g, '\n');

@@ -20,6 +20,7 @@ const EPISODES = {
   'hanxin-duoduo': { dir: '007-hanxin-duoduo', hero: 150, lines: ['多多益善', '兵越多，越难带'], name: '韩信', faceX: 1300 },
   'liubang-pengcheng': { dir: '008-liubang-pengcheng', hero: 149, lines: ['保护队友的刘邦', '把自己孩子推下车'], name: '刘邦', faceX: 1270 },
   'liubang-baideng': { dir: '009-liubang-baideng', hero: 149, lines: ['刘邦冲在最前面', '被围了七天'], name: '刘邦', faceX: 1270 },
+  'liubang-beigeng': { dir: '010-liubang-beigeng', hero: 149, lines: ['“分我一杯羹”', '原来是指自己亲爹'], name: '刘邦', faceX: 1270 },
 };
 
 const KAI = "'STKaiti','KaiTi',serif";

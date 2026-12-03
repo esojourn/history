@@ -37,6 +37,8 @@ VIDEOS = [
     ('008-liubang-pengcheng/liubang-pengcheng-h.mp4', '008-liubang-pengcheng/h/end.png'),
     ('009-liubang-baideng/liubang-baideng.mp4', '009-liubang-baideng/end.png'),
     ('009-liubang-baideng/liubang-baideng-h.mp4', '009-liubang-baideng/h/end.png'),
+    ('010-liubang-beigeng/liubang-beigeng.mp4', '010-liubang-beigeng/end.png'),
+    ('010-liubang-beigeng/liubang-beigeng-h.mp4', '010-liubang-beigeng/h/end.png'),
 ]
 PAD = 24      # 打码范围四周放宽的像素
 BLOCK = 28    # 马赛克格子边长（像素）。二维码一格约 7 像素，28 像素一格扫不出来，网址也认不出
