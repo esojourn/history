@@ -13,7 +13,7 @@ import { execFileSync } from 'node:child_process';
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const OUT = path.join(ROOT, 'out', 'cards');
 // 网址、二维码、标语：项目方 2026-12-05 改为新域名和“历史.永不止息.VIP”（已出的片子不重做）
-const URL_FULL = 'https://lishi.ybzx.vip/zh/', URL_SHOW = 'lishi.ybzx.vip', SLOGAN = '历史.永不止息.VIP';
+const URL_FULL = 'https://lishi.ybzx.vip/zh/', URL_SHOW = 'lishi.ybzx.vip', SLOGAN = '历史・永不止息・VIP';   // 点用全角居中的“・”（项目方 2026-12-05）
 fs.mkdirSync(OUT, { recursive: true });
 
 const qr = await QRCode.toDataURL(URL_FULL, { errorCorrectionLevel: 'H', margin: 2, width: 720, color: { dark: '#1B2A31', light: '#FFFFFF' } });
@@ -47,7 +47,7 @@ const end = `<style>${css}
   .qr img{width:100%;height:100%;display:block}
   .url{font-size:58px;font-weight:700;letter-spacing:.02em}
   .url small{display:block;margin-top:16px;font-size:34px;font-weight:400;color:var(--ink-2);letter-spacing:.08em}
-  .free{display:inline-block;margin-top:30px;padding:10px 26px;border-radius:40px;background:var(--zhu);color:#fff;font-size:32px;letter-spacing:.1em}
+  .free{display:inline-block;margin-top:30px;padding:10px 26px;border-radius:40px;background:var(--zhu);color:#fff;font-size:32px;letter-spacing:.2em;text-indent:.2em}
 </style>
 <div class="phone"><img src="${mobile}"></div>
 <div class="info">
@@ -95,7 +95,7 @@ const endV = `<style>${cssV}
   .qr img{width:100%;height:100%;display:block}
   .url{font-size:50px;font-weight:700}
   .url small{display:block;margin-top:14px;font-size:30px;font-weight:400;color:var(--ink-2);letter-spacing:.06em}
-  .free{margin-top:30px;padding:10px 28px;border-radius:40px;background:var(--zhu);color:#fff;font-size:32px;letter-spacing:.1em}
+  .free{margin-top:30px;padding:10px 28px;border-radius:40px;background:var(--zhu);color:#fff;font-size:32px;letter-spacing:.2em;text-indent:.2em}
 </style>
 <div class="phone"><img src="${mobile}"></div>
 <h1>历史长河</h1>

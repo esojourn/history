@@ -22,6 +22,8 @@ export const CREDIT = '图片来自《王者荣耀》官方';
 export const SITE_HOST = 'lishi.ybzx.vip';
 export const siteQr = person => `https://${SITE_HOST}/zh/#person/${person}`;
 export const END_SLOGAN = '历史.永不止息.VIP';
+// 画面上显示的写法：点换成全角居中的“・”（项目方 2026-12-05 要求），配合 endContact 里加大的字间距
+export const END_SLOGAN_SHOW = END_SLOGAN.split('.').join('・');
 export const END_LINE = '历史长河，永不止息。';
 // 结尾卡上二维码那一行（竖版、横版通用，项目方 2026-12-05 定版式）：左边二维码卡片；右边从上到下是
 // 网址、朱红底反白的 END_SLOGAN、灰色小字 hint（如“扫码看刘邦的关系图”）。朱红底和网址一样宽：
@@ -32,7 +34,7 @@ export const endContact = (qr, hint, marginTop = 30) => `<div style="display:fle
         <div style="width:250px;height:250px;padding:10px;background:#fff;border-radius:16px;box-shadow:0 10px 30px rgba(27,42,49,.18);box-sizing:border-box;flex:none"><img src="${qr}" style="width:100%;height:100%;display:block"></div>
         <div style="display:flex;flex-direction:column;width:max-content">
           <div style="font-size:50px;font-weight:700;line-height:1.2;white-space:nowrap">${SITE_HOST}</div>
-          <div style="margin-top:14px;padding:8px 0;border-radius:40px;background:#C4472D;color:#fff;font-size:26px;font-weight:400;letter-spacing:.08em;text-indent:.08em;text-align:center;white-space:nowrap">${END_SLOGAN}</div>
+          <div style="margin-top:14px;padding:8px 0;border-radius:40px;background:#C4472D;color:#fff;font-size:24px;font-weight:400;letter-spacing:.2em;text-indent:.2em;text-align:center;white-space:nowrap">${END_SLOGAN_SHOW}</div>
           <div style="margin-top:16px;width:0;min-width:100%;font-size:30px;font-weight:400;color:#55676C;letter-spacing:.06em;white-space:nowrap">${hint}</div>
         </div>
       </div>`;
