@@ -2,7 +2,7 @@
 //
 //   《峡谷之外的真实历史》二：兰陵王 - 一句“家事”，一杯毒酒      ← 系列名 + 第几篇 + 人物 - 副标题
 //   （空行）
-//   https://lishi.alz-ai.cn/zh/#person/gao-changgong     ← 网站上这个人物的网址
+//   https://lishi.ybzx.vip/zh/#person/gao-changgong     ← 网站上这个人物的网址
 //   （空行）
 //   旁白，一段一行，不编号、不写画面                   ← 只要念的；第一屏标题等“不念”的不放
 //   （空行）
@@ -23,7 +23,7 @@ import { fileURLToPath } from 'node:url';
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(HERE, '..', '..');
 const OUT = path.join(HERE, '..', 'out', 'heroes');
-const SITE = 'https://lishi.alz-ai.cn/zh/#person/';
+const SITE = 'https://lishi.ybzx.vip/zh/#person/';
 
 // 每一期：对应 scripts.md 里的第几篇（按“## 一、”这样的序号找）、成片目录（三位编号 = 篇序）、
 // 网站上的人物编号（与结尾二维码指向的一致）。新增一期就在这里加一行。

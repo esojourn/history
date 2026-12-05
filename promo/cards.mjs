@@ -12,7 +12,8 @@ import { execFileSync } from 'node:child_process';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const OUT = path.join(ROOT, 'out', 'cards');
-const URL_FULL = 'https://lishi.alz-ai.cn/zh/', URL_SHOW = 'lishi.alz-ai.cn';
+// 网址、二维码、标语：项目方 2026-12-05 改为新域名和“历史.永不止息.VIP”（已出的片子不重做）
+const URL_FULL = 'https://lishi.ybzx.vip/zh/', URL_SHOW = 'lishi.ybzx.vip', SLOGAN = '历史.永不止息.VIP';
 fs.mkdirSync(OUT, { recursive: true });
 
 const qr = await QRCode.toDataURL(URL_FULL, { errorCorrectionLevel: 'H', margin: 2, width: 720, color: { dark: '#1B2A31', light: '#FFFFFF' } });
@@ -54,7 +55,7 @@ const end = `<style>${css}
   <div class="tag">一张图，看懂各国历史</div>
   <div class="row">
     <div class="qr"><img src="${qr}"></div>
-    <div class="url">${URL_SHOW}<small>扫码或输入网址，电脑手机都能看</small><span class="free">免费开放</span></div>
+    <div class="url">${URL_SHOW}<small>扫码或输入网址</small><span class="free">${SLOGAN}</span></div>
   </div>
 </div>`;
 
@@ -100,7 +101,7 @@ const endV = `<style>${cssV}
 <h1>历史长河</h1>
 <div class="tag">一张图，看懂各国历史</div>
 <div class="cta"><div class="qr"><img src="${qr}"></div><div class="url">${URL_SHOW}<small>扫码或输入网址</small></div></div>
-<span class="free">电脑手机都能看 · 免费开放</span>`;
+<span class="free">${SLOGAN}</span>`;
 await page.setViewportSize({ width: 1080, height: 1920 });
 for (const [name, html, transparent] of [['title-v', titleV, true], ['bg-v', bgV, false], ['end-v-clear', endV, false]]) {
   await page.setContent(`<!doctype html><meta charset="utf-8">${html}`);

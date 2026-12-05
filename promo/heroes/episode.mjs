@@ -16,6 +16,13 @@ export const CHROME = process.env.CHROME || 'C:/Program Files/Google/Chrome/Appl
 export const VW = 390, VH = 844, DSF = 2;
 export const PAPER = '#efe9dc';
 export const CREDIT = '图片来自《王者荣耀》官方';
+// 结尾卡（项目方 2026-12-05 定，第十二集起用；已出的各集不重做）：
+// 网址和二维码都用新域名；网址下面那颗朱红小标签写 END_SLOGAN；结尾最后一句旁白是 END_LINE。
+// 二维码仍直接打开这一集人物的页面，所以网址下的“扫码看某某的关系图”照旧成立。
+export const SITE_HOST = 'lishi.ybzx.vip';
+export const siteQr = person => `https://${SITE_HOST}/zh/#person/${person}`;
+export const END_SLOGAN = '历史.永不止息.VIP';
+export const END_LINE = '历史长河，永不止息。';
 export const sleep = ms => new Promise(r => setTimeout(r, ms));
 export const ease = u => (u < .5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2);
 
