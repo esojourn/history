@@ -21,6 +21,7 @@ const EPISODES = {
   'liubang-pengcheng': { dir: '008-liubang-pengcheng', hero: 149, lines: ['保护队友的刘邦', '把自己孩子推下车'], name: '刘邦', faceX: 1270 },
   'liubang-baideng': { dir: '009-liubang-baideng', hero: 149, lines: ['刘邦冲在最前面', '被围了七天'], name: '刘邦', faceX: 1270 },
   'liubang-beigeng': { dir: '010-liubang-beigeng', hero: 149, lines: ['“分我一杯羹”', '原来是指自己亲爹'], name: '刘邦', faceX: 1270 },
+  // 刘邦第五集的平台封面项目方选了网站关系图的另一稿（covers-site.mjs 出，A 稿）；这一行出的是游戏图版本，跑完要再跑 covers-site.mjs
   'liubang-chaoyi': { dir: '012-liubang-chaoyi', hero: 149, lines: ['功臣喝醉砍柱子', '一个儒生来立规矩'], name: '刘邦', faceX: 1270 },
 };
 
