@@ -65,9 +65,30 @@ const MAPS = {
       { name: '邙山', at: [112.53, 34.775] },
     ],
   },
+  // 刘邦斩白蛇（番外）“丰邑西边的大泽”和“芒砀山斩白蛇”两句用的局部图：丰邑、沛县、芒砀山。
+  // 要让观众看出斩蛇处（丰邑西边的大泽，《史记》）和后来藏身处（芒、砀一带的山泽）是两个地方。
+  // 坐标凭记忆：丰邑按今江苏丰县，沛县按今江苏沛县，芒砀山按今河南永城东北芒山镇一带；大泽的具体位置史书没写，只写“在丰邑西边”。
+  'liubang-feng': {
+    title: '丰邑、沛县与芒砀山',
+    showTitle: true,
+    size: [1080, 820],
+    box: [115.75, 33.85, 117.45, 35.0],
+    rivers: {},
+    places: [
+      { name: '丰邑', at: [116.6, 34.69], dx: 26, dy: 14 },
+      { name: '沛县', note: '起兵，称沛公', at: [116.93, 34.72], dx: 24, dy: 12 },
+    ],
+    hills: [
+      { name: '芒砀山', note: '后来藏身处', at: [116.4, 34.16] },
+    ],
+    // 大泽：史书只说“丰西泽中”，具体在哪儿没写；虚线圈只表示“在丰邑西边”
+    marsh: [
+      { name: '大泽', note: '斩蛇处（《史记》）', at: [116.42, 34.68], rx: 70, ry: 44 },
+    ],
+  },
 };
 
-const load = (f) => JSON.parse(fs.readFileSync(path.join(NE, f + '.geojson'), 'utf8')).features;
+const load =(f) => JSON.parse(fs.readFileSync(path.join(NE, f + '.geojson'), 'utf8')).features;
 
 function draw(id, m) {
   const [w, s, e, n] = m.box;
@@ -109,6 +130,14 @@ function draw(id, m) {
   for (const h of m.hills || []) {
     const [x, y] = P(h.at);
     svg += `<path d="M${x - 98} ${y + 6}l20 -32l13 18l10 -13l19 27z" fill="#8a7763"/><text x="${x - 26}" y="${y + 8}" class="hill">${h.name}</text>`;
+    if (h.note) svg += `<text x="${x - 26}" y="${y + 44}" class="note">${h.note}</text>`;
+  }
+  // 沼泽：史书没写确切位置的，画一个虚线圈，名字写在圈下面
+  for (const z of m.marsh || []) {
+    const [x, y] = P(z.at);
+    svg += `<ellipse cx="${x}" cy="${y}" rx="${z.rx}" ry="${z.ry}" fill="#b9d2dc" fill-opacity=".45" stroke="#4f7d92" stroke-width="3" stroke-dasharray="10 8"/>`;
+    svg += `<text x="${x}" y="${y + 13}" text-anchor="middle" class="hill">${z.name}</text>`;
+    if (z.note) svg += `<text x="${x}" y="${y + z.ry + 40}" text-anchor="middle" class="note">${z.note}</text>`;
   }
   if (m.showTitle) svg += `<text x="44" y="84" class="title">${m.title}</text>`;
   return `<!doctype html><meta charset="utf-8"><style>
