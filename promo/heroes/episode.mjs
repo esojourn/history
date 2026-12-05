@@ -23,6 +23,19 @@ export const SITE_HOST = 'lishi.ybzx.vip';
 export const siteQr = person => `https://${SITE_HOST}/zh/#person/${person}`;
 export const END_SLOGAN = '历史.永不止息.VIP';
 export const END_LINE = '历史长河，永不止息。';
+// 结尾卡上二维码那一行（竖版、横版通用，项目方 2026-12-05 定版式）：左边二维码卡片；右边从上到下是
+// 网址、朱红底反白的 END_SLOGAN、灰色小字 hint（如“扫码看刘邦的关系图”）。朱红底和网址一样宽：
+// 右边这一栏的宽度只由网址决定，hint 不撑宽（太长时照常显示、不换行）。
+// qr 是 QRCode.toDataURL(siteQr(人物编号), …) 的结果；marginTop 是这一行离上面“一张图，看懂各国历史”的距离。
+// 打码脚本 mosaic-end.py 靠朱红底和它左边的白色二维码卡片定位，改这里的颜色或排法要一起看那边。
+export const endContact = (qr, hint, marginTop = 30) => `<div style="display:flex;align-items:center;gap:36px;margin-top:${marginTop}px">
+        <div style="width:250px;height:250px;padding:10px;background:#fff;border-radius:16px;box-shadow:0 10px 30px rgba(27,42,49,.18);box-sizing:border-box;flex:none"><img src="${qr}" style="width:100%;height:100%;display:block"></div>
+        <div style="display:flex;flex-direction:column;width:max-content">
+          <div style="font-size:50px;font-weight:700;line-height:1.2;white-space:nowrap">${SITE_HOST}</div>
+          <div style="margin-top:14px;padding:8px 0;border-radius:40px;background:#C4472D;color:#fff;font-size:26px;font-weight:400;letter-spacing:.08em;text-indent:.08em;text-align:center;white-space:nowrap">${END_SLOGAN}</div>
+          <div style="margin-top:16px;width:0;min-width:100%;font-size:30px;font-weight:400;color:#55676C;letter-spacing:.06em;white-space:nowrap">${hint}</div>
+        </div>
+      </div>`;
 export const sleep = ms => new Promise(r => setTimeout(r, ms));
 export const ease = u => (u < .5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2);
 
