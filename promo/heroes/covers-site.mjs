@@ -18,6 +18,7 @@ const EPISODES = {
   'liubang-chaoyi': { dir: '012-liubang-chaoyi', person: 'liu-bang', lines: ['功臣喝醉砍柱子', '一个儒生来立规矩'], name: '刘邦', descA: '网站上刘邦的关系图：<br>萧何、韩信、樊哙、周勃、曹参……', descB: '网站上刘邦的人物介绍', variants: ['A', 'B'] },
   'liubang-baishe': { dir: '013-liubang-baishe', person: 'liu-bang', lines: ['斩白蛇', '一个写进史书的传说'], name: '番外 · 刘邦', descA: '网站上刘邦的关系图：<br>萧何、韩信、樊哙、周勃、曹参……', descB: '网站上刘邦的人物介绍', variants: ['A'] },
   shangguan: { dir: '003-shangguan', person: 'shangguan-waner', inline: ['替仇人', '执笔'], name: '上官婉儿', descA: '网站上上官婉儿的关系图：<br>武则天、唐中宗、太平公主、唐玄宗', descB: '网站上上官婉儿的人物介绍', variants: ['A'] },
+  'shangguan-muzhi': { dir: '014-shangguan-muzhi', person: 'shangguan-waner', lines: ['史书和墓志', '两个完全不同的人'], name: '上官婉儿', descA: '网站上上官婉儿的关系图：<br>武则天、唐中宗、太平公主、唐玄宗', descB: '网站上上官婉儿的人物介绍', variants: ['A'] },
 };
 const want = process.argv.slice(2);
 for (const k of want) if (!EPISODES[k]) { console.error('没有这一期：' + k); process.exit(1); }
