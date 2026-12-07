@@ -26,6 +26,8 @@ VIDEOS = [
     ('001-hanxin/hanxin-landscape.mp4', '001-hanxin/h/end.png'),
     ('002-lanling/lanling.mp4', '002-lanling/end.png'),
     ('002-lanling/lanling-h.mp4', '002-lanling/h/end.png'),
+    ('003-shangguan/shangguan.mp4', '003-shangguan/end.png'),
+    ('003-shangguan/shangguan-h.mp4', '003-shangguan/h/end.png'),
     ('004-lanling2/lanling2.mp4', '004-lanling2/end.png'),
     ('004-lanling2/lanling2-h.mp4', '004-lanling2/h/end.png'),
     ('005-lanling-song/lanling-song.mp4', '005-lanling-song/end.png'),

@@ -30,7 +30,7 @@ const SITE = 'https://lishi.ybzx.vip/zh/#person/';
 const EPISODES = {
   hanxin: { no: '一', dir: '001-hanxin', person: 'han-xin' },
   lanling: { no: '二', dir: '002-lanling', person: 'gao-changgong' },
-  waner: { no: '三', dir: '003-waner', person: 'shangguan-waner' },
+  shangguan: { no: '三', dir: '003-shangguan', person: 'shangguan-waner' },
   lanling2: { no: '四', dir: '004-lanling2', person: 'gao-changgong' },
   'lanling-song': { no: '五', dir: '005-lanling-song', person: 'gao-changgong' },
   'hanxin-kuaxia': { no: '六', dir: '006-hanxin-kuaxia', person: 'han-xin' },

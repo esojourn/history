@@ -61,7 +61,7 @@
    - 字同这一期第一屏：系列刊头“峡谷之外的 真实历史”（朱红印章）、两行大标题（后一行金色）、小字人物名，右下角“图片来自《王者荣耀》官方”。大标题字号按最长一行自动缩小，不出画面、不压脸。
    - 新增一期时在 [covers.mjs](covers.mjs) 开头的 `EPISODES` 里加一行（成片目录、官网英雄编号、两行标题、人物名）；脸的位置不对，调这一行的 `faceX`（脸在官方横版图上的横坐标）。标题改了要重出封面。
    - 先在系统临时目录画好，再复制到成片目录并逐字节核对。
-   - 已出：`007-hanxin-duoduo`、`008-liubang-pengcheng`、`009-liubang-baideng`（2026-12-02），`010-liubang-beigeng`（2026-12-03），`012-liubang-chaoyi`、`013-liubang-baishe`（2026-12-05）。**`012-liubang-chaoyi` 例外**：项目方 2026-12-05 看过另一稿后，选用不带游戏图、画面是网站上刘邦关系图的版本（A 稿，[covers-site.mjs](covers-site.mjs) 出；同时出了人物介绍卡的 B 稿和 9:16、16:9 两种尺寸，都在 `012-liubang-chaoyi/cover-alt/`）。这一期的 `cover-4x3.png`、`cover-3x4.png` 是 A 稿，游戏图版本改名为 `cover-4x3-game.png`、`cover-3x4-game.png` 留着；视频第一屏仍是游戏图。**第十三篇 `013-liubang-baishe` 起**，项目方要求平台封面按 A 稿做：用 `node promo/heroes/covers-site.mjs <期名>` 出（只出 A，3:4、4:3 在成片目录，9:16、16:9 在 `cover-alt/`），这几期不再加进 `covers.mjs`；视频第一屏照旧用游戏图。更早的几期（001–006）还没有出这两张，要的话在 `EPISODES` 里补上即可。
+   - 已出：`007-hanxin-duoduo`、`008-liubang-pengcheng`、`009-liubang-baideng`（2026-12-02），`010-liubang-beigeng`（2026-12-03），`012-liubang-chaoyi`、`013-liubang-baishe`（2026-12-05），`003-shangguan`（2026-12-07，A 稿）。**`012-liubang-chaoyi` 例外**：项目方 2026-12-05 看过另一稿后，选用不带游戏图、画面是网站上刘邦关系图的版本（A 稿，[covers-site.mjs](covers-site.mjs) 出；同时出了人物介绍卡的 B 稿和 9:16、16:9 两种尺寸，都在 `012-liubang-chaoyi/cover-alt/`）。这一期的 `cover-4x3.png`、`cover-3x4.png` 是 A 稿，游戏图版本改名为 `cover-4x3-game.png`、`cover-3x4-game.png` 留着；视频第一屏仍是游戏图。**第十三篇 `013-liubang-baishe` 起**（以及其后出片的 `003-shangguan`），项目方要求平台封面按 A 稿做：用 `node promo/heroes/covers-site.mjs <期名>` 出（只出 A，3:4、4:3 在成片目录，9:16、16:9 在 `cover-alt/`），这几期不再加进 `covers.mjs`；视频第一屏照旧用游戏图。更早的几期（001–002、004–006）还没有出这两张，要的话在 `EPISODES` 里补上即可。
 8. **发布前检查**：对照本页第四节逐项过一遍。
 
 ## 三、每集的规格（AI 的建议，项目方未否定，可调整）
@@ -113,6 +113,7 @@
 | 韩信 | 150 | `150-mobileskin-1.jpg`、`-2.jpg`（竖版 727×1071）；`150-bigskin-1.jpg`、`-2.jpg`（横版 1920×882） | 王者荣耀官网英雄资料页 <https://pvp.qq.com/web201605/herodetail/150.shtml> | 2026-11-24 |
 | 兰陵王 | 153 | `153-mobileskin-1.jpg`、`-2.jpg`（竖版）；`153-bigskin-1.jpg`、`-2.jpg`（横版） | 王者荣耀官网英雄资料页 <https://pvp.qq.com/web201605/herodetail/153.shtml> | 2026-11-24 |
 | 刘邦 | 149 | `149-mobileskin-1.jpg`（竖版 727×1071）；`149-bigskin-1.jpg`（横版 1920×882），都是默认造型 | 王者荣耀官网英雄资料页 <https://pvp.qq.com/web201605/herodetail/149.shtml>；图片地址 `https://game.gtimg.cn/images/yxzj/img201606/skin/hero-info/149/149-mobileskin-1.jpg`（横版把 `mobileskin` 换成 `bigskin`） | 2026-11-30 |
+| 上官婉儿 | 513 | `513-mobileskin-1.jpg`（竖版 727×1071）；`513-bigskin-1.jpg`（横版 1920×882），都是默认造型 | 王者荣耀官网英雄资料页 <https://pvp.qq.com/web201605/herodetail/513.shtml>；图片地址 `https://game.gtimg.cn/images/yxzj/img201606/skin/hero-info/513/513-mobileskin-1.jpg`（横版把 `mobileskin` 换成 `bigskin`） | 2026-12-07 |
 
 各集实际用到的图片：
 
@@ -143,6 +144,9 @@
 | 刘邦（白登） | `149-mobileskin-1.jpg`（默认造型，竖版）、`149-bigskin-1.jpg`（横版，模糊垫底） | 第一屏标题画面（停约 1.6 秒后淡入正片） | 同刘邦彭城一篇的版式（朱红印章刊头）；大字“刘邦冲在最前面 / 被围了七天”（后一行金色，一行 7 个字，用 132 像素）、小字“刘邦”；字在下方，不压脸；右下角标注“图片来自《王者荣耀》官方”。另存为 `promo/out/heroes/009-liubang-baideng/cover.png` |
 | 刘邦（白登） | `149-bigskin-1.jpg`（默认造型，横版） | 第一屏之后约 8 秒（第一句旁白念完） | 同刘邦彭城一篇：裁出人物的脸和上身那一块（原图 x 880 起、794×882）缓慢推近，模糊的同一张图垫底；上方系列标题和“刘邦冲在最前面，被围了七天”，左下角标注“图片来自《王者荣耀》官方” |
 | 刘邦（白登）·横版 | `149-bigskin-1.jpg`（默认造型，横版） | 第一屏，以及之后约 8 秒（第一句旁白念完） | 同刘邦彭城一篇横版：图片放大到画面等高、左移 230 像素，刘邦的脸在偏右，左边压暗放字，字不压脸；朱红印章刊头，大字“刘邦冲在最前面 / 被围了七天”（124 像素）、小字“刘邦”。之后那几秒只留系列标题和“刘邦冲在最前面，被围了七天”，图片朝脸缓慢推近；右下角标注“图片来自《王者荣耀》官方”。第一屏另存为 `promo/out/heroes/009-liubang-baideng/h/cover.png` |
+| 上官婉儿 | `513-mobileskin-1.jpg`（默认造型，竖版）、`513-bigskin-1.jpg`（横版，模糊垫底） | 第一屏标题画面（停约 1.6 秒后淡入正片） | 同刘邦各集的版式（朱红印章刊头）；大字单行“替仇人执笔”（5 个字，154 像素，“执笔”金色）、小字“上官婉儿”；字在下方，不压脸；右下角标注“图片来自《王者荣耀》官方”。另存为 `promo/out/heroes/003-shangguan/cover.png` |
+| 上官婉儿 | `513-bigskin-1.jpg`（默认造型，横版） | 第一屏之后约 6 秒（第一句旁白念完） | 同刘邦各集：裁出人物的脸、执笔手和上身那一块（原图 x 540 起、794×882）缓慢推近，模糊的同一张图垫底；上方系列标题和“上官婉儿：替仇人执笔”，左下角标注“图片来自《王者荣耀》官方” |
+| 上官婉儿·横版 | `513-bigskin-1.jpg`（默认造型，横版） | 第一屏，以及之后约 6 秒（第一句旁白念完） | 图片放大到画面等高、右移 240 像素，人物在偏右，左边压暗放字，字不压脸；朱红印章刊头，大字单行“替仇人执笔”（150 像素，“执笔”金色）、小字“上官婉儿”。之后那几秒只留系列标题和“上官婉儿：替仇人执笔”，图片朝脸缓慢推近；右下角标注“图片来自《王者荣耀》官方”。第一屏另存为 `promo/out/heroes/003-shangguan/h/cover.png` |
 
 收集办法（其他人物照此办理）：
 
@@ -199,7 +203,7 @@ CC BY-SA 的“相同方式共享”是对改编照片本身而言；视频里�
 
 ## 六、成片
 
-成片和中间文件都在 `promo/out/heroes/<编号>-<期>/`，不进仓库。编号三位数，等于这一期在 [scripts.md](scripts.md) 里的篇序，和 txt 标题里的序号一致：`001-hanxin`（韩信第一篇）、`002-lanling`（兰陵王第一篇）、`003-shangguan`（上官婉儿，还没出片）、`004-lanling2`（兰陵王第二篇）、`005-lanling-song`（兰陵王番外）、`006-hanxin-kuaxia`（韩信“胯下之辱”）、`007-hanxin-duoduo`（韩信“多多益善”）、`008-liubang-pengcheng`（刘邦彭城）、`009-liubang-baideng`（刘邦白登）。新增一期时按篇序接着编，同时改这一期录制脚本里的目录名和 `export-txt.mjs` 的 `EPISODES`。`img`、`maps`、`ne`、`title-sample`、`tmp` 是共用素材和临时文件，`ia-ryoo`（番外篇的乐曲录像）、`wm-lanling-song`（番外篇的照片）是下载的素材，都不编号。
+成片和中间文件都在 `promo/out/heroes/<编号>-<期>/`，不进仓库。编号三位数，等于这一期在 [scripts.md](scripts.md) 里的篇序，和 txt 标题里的序号一致：`001-hanxin`（韩信第一篇）、`002-lanling`（兰陵王第一篇）、`003-shangguan`（上官婉儿）、`004-lanling2`（兰陵王第二篇）、`005-lanling-song`（兰陵王番外）、`006-hanxin-kuaxia`（韩信“胯下之辱”）、`007-hanxin-duoduo`（韩信“多多益善”）、`008-liubang-pengcheng`（刘邦彭城）、`009-liubang-baideng`（刘邦白登）。新增一期时按篇序接着编，同时改这一期录制脚本里的目录名和 `export-txt.mjs` 的 `EPISODES`。`img`、`maps`、`ne`、`title-sample`、`tmp` 是共用素材和临时文件，`ia-ryoo`（番外篇的乐曲录像）、`wm-lanling-song`（番外篇的照片）是下载的素材，都不编号。
 
 | 集 | 成片 | 时长 | 出片日期 | 状态 |
 |---|---|---|---|---|
@@ -223,10 +227,12 @@ CC BY-SA 的“相同方式共享”是对改编照片本身而言；视频里�
 | 刘邦（朝仪）·横版 | `promo/out/heroes/012-liubang-chaoyi/liubang-chaoyi-h.mp4`（1920×1080） | 2 分 12 秒 | 2026-12-05 | 初版，待项目方看片 |
 | 刘邦（斩白蛇，番外） | `promo/out/heroes/013-liubang-baishe/liubang-baishe.mp4`（1080×1920） | 2 分 13 秒 | 2026-12-05 | 初版，待项目方看片（尤其地图、观点卡和角上的“传说”）、听配音（尤其“亭长”“芒砀山”“顾颉刚”） |
 | 刘邦（斩白蛇，番外）·横版 | `promo/out/heroes/013-liubang-baishe/liubang-baishe-h.mp4`（1920×1080） | 2 分 13 秒 | 2026-12-05 | 初版，待项目方看片 |
+| 上官婉儿 | `promo/out/heroes/003-shangguan/shangguan.mp4`（1080×1920） | 2 分 17 秒 | 2026-12-07 | 初版，待项目方看片、听配音（尤其“专恣”“襁褓”“昭容”“相王”“刘幽求”“篆法”“飞白”“章草”） |
+| 上官婉儿·横版 | `promo/out/heroes/003-shangguan/shangguan-h.mp4`（1920×1080） | 2 分 17 秒 | 2026-12-07 | 初版，待项目方看片 |
 
 ### 打码版
 
-项目方 2026-12-01 要求：所有成片（001–008，横版、竖版；以后新出的也一样）**另出一稿**，结尾一屏的二维码、网址、“扫码看某某的关系图”和“电脑手机都能看 · 免费开放”打上马赛克。原片不动，打码版放在原片旁边，文件名后面加 `-mosaic`，例：`001-hanxin/hanxin-mosaic.mp4`、`001-hanxin/hanxin-landscape-mosaic.mp4`。上表 16 支都有对应的打码版（003 上官婉儿还没出片；009 刘邦白登 2026-12-02 出片时跟着出）。
+项目方 2026-12-01 要求：所有成片（001–008，横版、竖版；以后新出的也一样）**另出一稿**，结尾一屏的二维码、网址、“扫码看某某的关系图”和“电脑手机都能看 · 免费开放”打上马赛克。原片不动，打码版放在原片旁边，文件名后面加 `-mosaic`，例：`001-hanxin/hanxin-mosaic.mp4`、`001-hanxin/hanxin-landscape-mosaic.mp4`。上表各支都有对应的打码版（新出的各期出片时跟着出；`003-shangguan` 2026-12-07 出片时一并出了）。
 
 - 打码范围：二维码卡片左上角到“免费开放”那块朱红底的右边，四周各放宽 24 像素（竖版 700×308，横版 728×308）。“历史长河”“一张图，看懂各国历史”、顶上的系列名和下面的史料小字不打。
 - 马赛克一格 28 像素（二维码一格约 7 像素），扫不出来，网址也认不出。
@@ -817,6 +823,35 @@ python promo/heroes/mosaic-end.py liubang-baishe
 node promo/heroes/covers-site.mjs liubang-baishe  # 平台封面（A 稿）
 ```
 
+### 上官婉儿一篇是怎么做的
+
+- 脚本 [shangguan.mjs](shangguan.mjs)（竖版）、[shangguan-h.mjs](shangguan-h.mjs)（横版），旁白 [shangguan.yaml](shangguan.yaml)，与 scripts.md 第三篇定稿逐字一致（17 段、666 字，开录前自动对照；一行一段，没有拆）。第一屏文字、片尾小字也从 scripts.md 读来对照。做法照刘邦第五集（[liubang-chaoyi.mjs](liubang-chaoyi.mjs)），不配地图。
+- 13 张史书原文卡竖版、横版共用 [shangguan-quotes.mjs](shangguan-quotes.mjs)（《资治通鉴》8 张、《旧唐书》4 张、《新唐书》1 张），开录前逐张对照定稿“画面”一栏和核实记录，按出处分开校验，对不上就停。
+- 网站画面用 `person/shangguan-waner` 和事件 `event/tanglong-zhengbian`（唐隆政变）；网站上没有上官仪的条目，讲祖父那一段画面停在上官婉儿的人物卡和关系图上，靠原文卡撑画面；最后一段（`n17`）展示上官婉儿与武则天、唐中宗、太平公主、唐玄宗五人同屏的关系图（竖版收起卡片露全图，横版鼠标依次滑过四人），念到“历史长河”时结尾卡淡入。
+- 第一屏照旧用官网游戏图片（513 号默认造型）：朱红印章刊头，单行大字“替仇人执笔”（“执笔”金色，竖版 154 像素、横版 150 像素），小字“上官婉儿”；横版横图右移 240 像素，左边压暗放字不压脸。
+- 结尾卡：`siteQr('shangguan-waner')`、`endContact(qr, '扫码看婉儿的关系图')`（横版第三个参数 40）。竖版、横版成片尾帧的二维码都已用 `scan.mjs` 扫出 `https://lishi.ybzx.vip/zh/#person/shangguan-waner`；两支打码版尾帧确认扫不出。
+- 读音提示：“专恣”送“专自”，“相王”送“像王”。
+- **平台封面**：按项目方要求出 A 稿（网站上上官婉儿的关系图，不用游戏图）。[covers-site.mjs](covers-site.mjs) 扩展为按每期 `person` 分别截网站图、支持单行标题 `inline` 与自定义左栏说明；`003-shangguan/cover-3x4.png`、`cover-4x3.png` 是 A 稿，9:16、16:9 两种在 `cover-alt/`。这一期没有加进 `covers.mjs`。
+- `export-txt.mjs`、`mosaic-end.py` 加这一期，`shangguan.txt`、`shangguan-nourl.txt`、竖/横打码版都已出，成片目录 `003-shangguan`。四支视频（竖版、横版及各自打码版）均已通过 `ffprobe` 和整段解码检查，零报错。
+- 时长：竖版 2 分 17 秒（136.74 秒）、横版 2 分 17 秒（136.74 秒），含第一屏约 1.6 秒（淡入交叠后净增约 1.2 秒），配音念完约 128 秒。
+- **还没做到、要项目方知道的**：
+  1. 配音是机器合成的，AI 听不到成品。请项目方听一遍，尤其注意：“专恣”（zì）、“襁褓”（qiǎng bǎo）、“昭容”、“相王”（xiàng）、“刘幽求”、“篆法”“飞白”“章草”、“墓志”以及文言引文断句和语调。
+  2. 官方游戏视频没有拿到，开头用的是官网图片加缓慢推近。
+  3. 网站条目 `person/shangguan-waner` 和 `event/tanglong-zhengbian` 与史书核对发现的 6 处小出入按约定暂未改，成片里涉及处均以史书原文卡为准。
+
+### 重出上官婉儿一篇
+
+```bash
+npm run build                                   # 仓库根目录：先生成最新的 dist/
+python promo/tts.py --engine volc --speed 1.25 --yaml heroes/shangguan.yaml --out out/heroes/003-shangguan/voice   # 配音（改了旁白才要重跑）
+node promo/heroes/shangguan.mjs --still         # 竖版：只截图检查
+node promo/heroes/shangguan.mjs --music promo/out/music-dl/C-lexin-upbeat-documentary.mp3       # 竖版成片
+node promo/heroes/shangguan-h.mjs --music promo/out/music-dl/C-lexin-upbeat-documentary.mp3     # 横版成片（用竖版的配音；竖版录完再跑，同时录会卡）
+node promo/heroes/export-txt.mjs shangguan
+python promo/heroes/mosaic-end.py shangguan
+node promo/heroes/covers-site.mjs shangguan     # 平台封面（A 稿）
+```
+
 ## 七、候选人物
 
 除高渐离、花木兰外，网站上都已有条目。
@@ -838,7 +873,7 @@ node promo/heroes/covers-site.mjs liubang-baishe  # 平台封面（A 稿）
 | 刘邦（其他） | 坦克 | 2026-11-30 调研过、原文已核的候选（白登之围已写成第九篇，“分我一杯羹”和祝寿已写成第十篇，《大风歌》与拒医已写成第十一篇，叔孙通定朝仪已写成第十二篇，斩白蛇已写成第十三篇）：鸿门宴（主角不是刘邦）。调研记录见 scripts.md 第八篇缘起 | 候选 |
 | 孙膑 | 辅助 | 被庞涓陷害受刑，十多年后在马陵设伏逼死庞涓 | 候选 |
 | 白起 | 坦克 | 长平之战后坑杀赵国降卒，最后自己也被秦王赐死 | 候选 |
-| 上官婉儿 | 法师 | 招式用书法名（篆法、飞白、章草）；祖父上官仪因替高宗拟废后诏被诬陷处死，她在襁褓中入宫服役，十四岁被武则天召见，后来替武则天、唐中宗掌管诏书；中宗去世后与太平公主拟遗诏让相王辅政，被韦氏一党删掉；唐隆政变时持烛出迎、出示草稿，仍被李隆基斩于旗下；结尾前一句带过 2013 年出土墓志（《旧唐书》《新唐书》《资治通鉴》已对照原文，墓志录文见维基文库） | 文案定稿（2026-12-07）；标题《上官婉儿：替仇人执笔》（scripts.md 第三篇）；旁白约 666 字、约 2 分 25 秒；史书原文卡 13 张；不配地图；还没做视频 |
+| 上官婉儿 | 法师 | 招式用书法名（篆法、飞白、章草）；祖父上官仪因替高宗拟废后诏被诬陷处死，她在襁褓中入宫服役，十四岁被武则天召见，后来替武则天、唐中宗掌管诏书；中宗去世后与太平公主拟遗诏让相王辅政，被韦氏一党删掉；唐隆政变时持烛出迎、出示草稿，仍被李隆基斩于旗下；结尾前一句带过 2013 年出土墓志（《旧唐书》《新唐书》《资治通鉴》已对照原文，墓志录文见维基文库） | 文案定稿（2026-12-07）；标题《上官婉儿：替仇人执笔》（scripts.md 第三篇）；旁白约 666 字、约 2 分 25 秒；史书原文卡 13 张；不配地图；竖版、横版成片初版（2026-12-07，都是 2 分 17 秒） |
 | 狄仁杰 | 射手、神探 | 不是侦探；被酷吏来俊臣下狱，把申冤书藏在棉衣里送出去 | 候选 |
 | 王昭君 | 法师 | 出塞后丈夫去世，上书求归，朝廷命她从胡俗再嫁 | 候选 |
 | 李白 | 刺客 | 卷入永王一案，流放夜郎，半路遇赦 | 候选 |
@@ -902,3 +937,4 @@ node promo/heroes/covers-site.mjs liubang-baishe  # 平台封面（A 稿）
 - 2026-12-05：刘邦最后一集文案定稿（scripts.md 第十三篇《番外 · 斩白蛇：一个写进史书的传说》），按番外篇口径（第四节第 8 条）讲传说：开头说明“这是传说”，史书部分对照《史记》高祖本纪、封禅书和《汉书》高帝纪、郊祀志；后人部分讲汉朝的德从水德改到火德、“赤帝”才和火德挂钩，斩蛇处在丰西而不是芒砀山（《续汉书·郡国志》），以及顾颉刚认为故事是西汉末年编的（项目方要求加上，用观点卡标明是他的看法）。旁白约 680 字，约 2 分 28 秒，项目方定稿时不删。网站 `person/liu-bang` 没有写斩白蛇，暂不补。
 - 2026-12-05：刘邦斩白蛇一篇（第十三篇，番外）出竖版、横版成片初版（都是 2 分 13 秒），项目方定稿后要求做视频：新增 `liubang-baishe.mjs`、`liubang-baishe-h.mjs`、`liubang-baishe.yaml`，9 张原文卡共用 `liubang-baishe-quotes.mjs`（按出处分开对照核实记录），顾颉刚那一段的观点卡写在 `liubang-baishe-view.mjs`；番外篇的标法：网站画面角上一直标“传说”，《史记》原文卡上方标“传说 · 《史记》所记”；新画局部地图 `liubang-feng`（丰邑、沛县、芒砀山，丰邑西边的大泽画虚线圈），`map.mjs` 加了山名说明和沼泽虚线圈两种画法；“亭长”“芒砀”“颉刚”“塞进去”用读音提示。平台封面按项目方要求用 A 稿（网站关系图）：`covers-site.mjs` 改成按期出，第十三篇只出 A，标题字号按最长一行自动缩小。`export-txt.mjs`、`mosaic-end.py` 加这一期，txt、打码版、平台封面都已出，成片目录 `013-liubang-baishe`。
 - 2026-12-07：上官婉儿一篇文案定稿（scripts.md 第三篇《上官婉儿：替仇人执笔》）：项目方批复“标题用 C。墓志用 B。其他按你推荐。”——标题定《上官婉儿：替仇人执笔》；开头第二句点出“替害死祖父的人写诏书”的反差，中段相应微调避免重复；李隆基不放过她一事按第十篇口径不做解读、也不说“史书没有写”，直接停在“斩于旗下”；结尾前用一句话带过 2013 年陕西出土、刻在死后两个月的墓志，不展开、不引录文原文；不配地图；平台封面按 A 稿（网站关系图）做；网站条目 `person/shangguan-waner`、`event/tanglong-zhengbian` 的 6 处小出入暂不改。旁白约 666 字、约 2 分 25 秒，原文卡 13 张。候选表已更新；还没做视频。
+- 2026-12-07：上官婉儿一篇（第三篇）出竖版、横版成片初版（都是 2 分 17 秒）：收集上官婉儿官网图片（513 号默认造型，放 `promo/out/heroes/img/`，不入库）；新增 `shangguan.yaml`、`shangguan-quotes.mjs`、`shangguan.mjs`、`shangguan-h.mjs`，13 张原文卡共用 `shangguan-quotes.mjs` 并按出处分开对照定稿和核实记录；结尾卡用 `episode.mjs` 的 `siteQr('shangguan-waner')` 与 `endContact(qr, '扫码看婉儿的关系图')`，竖/横尾帧二维码均已扫出 `https://lishi.ybzx.vip/zh/#person/shangguan-waner`；“专恣”“相王”用读音提示；不配地图。平台封面按 A 稿做：`covers-site.mjs` 扩展支持按 `person` 截网站图与单行标题 `inline`，生成 3:4、4:3、9:16、16:9 四张 A 稿封面；`export-txt.mjs`、`mosaic-end.py` 加这一期，txt（带网址/不带网址）、竖/横打码版（尾帧确认扫不出二维码）都已出，成片目录 `003-shangguan`，四支视频全部通过 `ffprobe` 与整段解码检查。
