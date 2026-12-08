@@ -41,6 +41,7 @@ const EPISODES = {
   'liubang-chaoyi': { no: '十二', dir: '012-liubang-chaoyi', person: 'liu-bang' },
   'liubang-baishe': { no: '十三', dir: '013-liubang-baishe', person: 'liu-bang' },
   'shangguan-muzhi': { no: '十四', dir: '014-shangguan-muzhi', person: 'shangguan-waner' },
+  'shangguan-pingshi': { no: '十五', dir: '015-shangguan-pingshi', person: 'shangguan-waner' },
 };
 
 const md = fs.readFileSync(path.join(HERE, 'scripts.md'), 'utf8').replace(/\r\n/g, '\n');
